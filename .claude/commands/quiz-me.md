@@ -1,5 +1,11 @@
 # /quiz-me — Retrieval practice round (FSRS-lite + generation-first)
 
+<!-- Steps 1, 3 (generation-first core), 4 (grading), 5 (SM-2 scheduling), and 6
+     (end summary) below are the shared core synced from
+     quiron/templates/commands/quiz-me.md — keep them in sync with that file.
+     Everything else here is this vault's own extension (live Anki deck,
+     self-explain, quiron evidence wiring). -->
+
 Read `00-Meta/progress.json` for phase/topic context. Read all flashcard-style
 files in `04-Quiz-Bank/` (plain `Q:` / `A:` pairs — skip exercise-sheet files
 that have no `Q:` lines, e.g. worked-problem sets). This covers the frozen
@@ -42,6 +48,26 @@ owns scheduling there.
    to the card's `Ref:` line (topic-note section or source file) for the
    full derivation — the stored `A:` is intentionally terse, comparing
    against it alone isn't enough for these.
+
+   **If the card is `self-explain: true` and was graded correct or
+   partial** (only for the live `04-Quiz-Bank/karpathy/` deck — the frozen
+   archive isn't tracked by quiron), that explanation is evidence you
+   actually understand the concept, not just that you can answer it —
+   record it:
+   1. Write the explanation, paraphrased faithfully in your own words (not
+      a verbatim transcript), to `05-Explanations/<card-filename-stem>.md`
+      — create the file if it doesn't exist for this card, or append a new
+      dated section if it does. No frontmatter required beyond a `date:`
+      line — this is a raw record, not a `02-Topics/` note.
+   2. Run:
+      ```
+      uv run --directory C:\SANTIAGO\quiron quiron evidence --add --vault <this vault> --card <card_path> --kind explained --ref 05-Explanations/<file>.md
+      ```
+   3. If it reports the card isn't mapped to any concept, don't treat it as
+      an error — mention it in the round's closing summary and move on;
+      the card's `Ref:` is presumably one of the already-known dangling
+      ones from quiron's Fase 1. An incorrect answer produces no evidence
+      at all — only correct/partial count as actually having explained it.
 
 5. **Update scheduling** for that question's `srs:` line right after grading
    (SM-2 simplified), write it back into the file immediately:

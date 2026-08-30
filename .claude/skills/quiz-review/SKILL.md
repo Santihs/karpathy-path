@@ -1,11 +1,16 @@
 ---
-name: harvard-review
-description: Dispatch the harvard-reviewer subagent (a Harvard-caliber ML/AI + software engineering + learning-science expert) to review freshly-written or existing karpathy-path quiz cards and/or topic notes, then apply its recommended fixes. Use this whenever the user asks to "review the cards", "revisa las preguntas/cards", "revisa mis apuntes/notas", says something like "lanza un profesor/harvard que revise", or right after generating new 04-Quiz-Bank/karpathy cards or a 02-Topics note when the session calls for a quality pass before committing. Covers BOTH quiz-card accuracy+Anki-sizing review and topic-note rigor review in one workflow — don't hand-roll a review prompt inline, use this skill so the review stays consistent across sessions.
+name: quiz-review
+description: Dispatch the quiz-reviewer subagent (a subject-matter + learning-science expert) to review freshly-written or existing quiz cards and/or topic notes, then apply its recommended fixes. Use this whenever the user asks to "review the cards", "revisa las preguntas/cards", "revisa mis apuntes/notas", says something like "lanza un profesor/harvard que revise" (legacy phrasing kept intentionally), or right after generating new 04-Quiz-Bank/karpathy cards or a 02-Topics note when the session calls for a quality pass before committing. Covers BOTH quiz-card accuracy+Anki-sizing review and topic-note rigor review in one workflow — don't hand-roll a review prompt inline, use this skill so the review stays consistent across sessions.
 ---
 
-# harvard-review
+# quiz-review
 
-One read-only subagent (`harvard-reviewer`, see `.claude/agents/harvard-reviewer.md`) does the actual reviewing — this skill is just the workflow around dispatching it, applying its findings, and cleaning up afterward. Never review inline yourself as the main thread; the whole point is a second, adversarial, expert pass that isn't anchored on the same reasoning that produced the material.
+## Parameters for this vault
+- **Deck path:** `04-Quiz-Bank/karpathy/*.md`
+- **Topic notes path:** `02-Topics/*.md`
+- **Re-sync command:** `/sync-anki` (or `npx yanki sync 04-Quiz-Bank/karpathy --namespace "Yanki Obsidian - Vault ID bd1a42340b1cd31b"`)
+
+One read-only subagent (`quiz-reviewer`, see `.claude/agents/quiz-reviewer.md`) does the actual reviewing — this skill is just the workflow around dispatching it, applying its findings, and cleaning up afterward. Never review inline yourself as the main thread; the whole point is a second, adversarial, expert pass that isn't anchored on the same reasoning that produced the material.
 
 ## When to use which mode
 
@@ -17,7 +22,7 @@ One read-only subagent (`harvard-reviewer`, see `.claude/agents/harvard-reviewer
 
 1. **Identify the target files.** For cards mode, that's the specific `.md` files just written or named by the user (not the whole deck — reviewing 100+ unrelated cards in one pass dilutes the report and burns context for no reason). For notes mode, the specific `02-Topics/*.md` file(s).
 
-2. **Dispatch the subagent.** Use the Agent tool with `subagent_type: harvard-reviewer`. Give it the exact file paths (absolute), and for cards mode remind it to also read the `Ref:`'d source note(s) so it can cross-check accuracy — it will do this anyway per its instructions, but naming the source note paths up front saves it a search. Run in the foreground (`run_in_background: false`) — you need its report before you can act, this isn't a fire-and-forget task.
+2. **Dispatch the subagent.** Use the Agent tool with `subagent_type: quiz-reviewer`. Give it the exact file paths (absolute), and for cards mode remind it to also read the `Ref:`'d source note(s) so it can cross-check accuracy — it will do this anyway per its instructions, but naming the source note paths up front saves it a search. Run in the foreground (`run_in_background: false`) — you need its report before you can act, this isn't a fire-and-forget task.
 
 3. **Apply the fixes.** The agent never edits files itself — read its report and apply each recommended change with Edit/Write, same as you would from any code review. For card splits: create the new files, trim/delete the old ones per the report, keep tags and `self-explain` flags as the report specifies. Don't silently skip a recommendation — if you disagree with one, say so to the user rather than quietly dropping it.
 
