@@ -30,7 +30,7 @@ review:
 
 1. Dispatch `quiz-reviewer` (Agent tool, `subagent_type: quiz-reviewer`) on those exact paths, foreground.
 2. Apply every recommended fix with Edit/Write.
-3. Run `/sync-anki` if any card file changed.
+3. Run this vault's re-sync command (see `quiz-review`'s parameters) if any card file changed.
 
 ## Step 3 — Record the verdicts
 
