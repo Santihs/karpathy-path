@@ -32,3 +32,5 @@ Esto es la **magnitud** (norma) del vector resultado v×w — no lo que calcula 
 | Relación con área | Es el factor de escala | Su norma (aparte) = área |
 
 Ver también [[cross-product-real-world-ml-uses]], [[duality-in-neural-networks]].
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 6 — The Determinant`

@@ -12,4 +12,4 @@ noteId: 1786682560085
 
 pmf: `P(X == x)`, lookup exacto tipo `dict[x]`. cdf: `P(X <= x)`, acumulado.
 
-Ref: `02-Topics/Probability-Fundamentals.md — Parte 2, sección 7`
+Ref: `02-Topics/Probability-Fundamentals.md — 7. Discrete vs continuous probabilities (6.2)`

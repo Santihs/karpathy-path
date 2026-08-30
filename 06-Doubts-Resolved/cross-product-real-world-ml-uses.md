@@ -26,3 +26,5 @@ Dónde sí aparece:
 ## Fuentes
 - [The Right-Hand Rule: Why Physics and 3D Graphics Both Need a Perpendicular Vector](https://www.mathisimple.com/calculator/articles/cross-product-right-hand-rule)
 - [Automatically Learning Feature Crossing from Model Interpretation for Tabular Data](https://openreview.net/forum?id=Sye2s2VtDr)
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 10 — Cross Products (2026-06-29)`

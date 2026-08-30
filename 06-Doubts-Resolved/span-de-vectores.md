@@ -18,3 +18,5 @@ No es "los vectores en sí" — es el universo entero de resultados alcanzables 
 ## Fuentes
 - [Linear span - Wikipedia](https://en.wikipedia.org/wiki/Linear_span)
 - [Linear combinations, span, and basis vectors — 3Blue1Brown](https://www.3blue1brown.com/lessons/span/)
+
+Ref: `02-Topics/Coding-the-Matrix-Vector-Space.md — 5. Span (3.2.1, p.147-148)`

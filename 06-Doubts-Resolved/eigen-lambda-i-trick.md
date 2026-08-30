@@ -25,3 +25,5 @@ Esta última forma es la que importa: `(A - λI)` es una matriz. La ecuación di
 ## Fuentes
 
 - [3Blue1Brown — Essence of Linear Algebra, Ch 14: Eigenvectors and eigenvalues](https://www.3blue1brown.com/topics/linear-algebra) — derivación completa en video, verificado contra los frames pegados en la sesión.
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 14 — Eigenvectors and Eigenvalues (2026-08-05)`

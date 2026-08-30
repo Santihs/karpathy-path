@@ -12,4 +12,4 @@ noteId: 1786683042570
 
 Porque en continuo `P(X == x exacto)` da 0 (infinitos valores posibles, cada punto tiene masa cero) — hay que preguntar por un rango/acumulado, no por un punto exacto.
 
-Ref: `02-Topics/Probability-Fundamentals.md — Parte 2, sección 7`
+Ref: `02-Topics/Probability-Fundamentals.md — 7. Discrete vs continuous probabilities (6.2)`

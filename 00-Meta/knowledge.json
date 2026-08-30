@@ -1,0 +1,5114 @@
+{
+  "schema_version": 1,
+  "concepts": [
+    {
+      "slug": "coding-the-matrix-basis--1-coordinate-systems-5-1",
+      "title": "1. Coordinate systems (5.1)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en 5.1.1-5.1.3"
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-1-1-la-idea-de-descartes",
+      "title": "5.1.1 — La idea de Descartes",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-1-2-representacion-de-coordenadas",
+      "title": "5.1.2 — Representación de coordenadas",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-1-3-coordenadas-y-matrix-vector-multiplication",
+      "title": "5.1.3 — Coordenadas y matrix-vector multiplication",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--2-first-look-at-lossy-compression-5-2",
+      "title": "2. First look at lossy compression (5.2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en las 3 strategies"
+    },
+    {
+      "slug": "coding-the-matrix-basis--strategy-1-podar-valores-por-magnitud-5-2-1",
+      "title": "Strategy 1 — podar valores por magnitud (5.2.1)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--strategy-2-guardar-coordenadas-sin-perdida-5-2-2",
+      "title": "Strategy 2 — guardar coordenadas, sin pérdida (5.2.2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--strategy-3-hibrida-la-que-funciona",
+      "title": "Strategy 3 — híbrida (la que funciona)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--3-fundamental-questions-5-2-4-5-2-5-unicidad-y-minimalidad",
+      "title": "3. Fundamental Questions 5.2.4/5.2.5 — unicidad y minimalidad",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en 5.2.4/5.2.5"
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-2-4-unicidad-de-coordenadas",
+      "title": "5.2.4 — unicidad de coordenadas",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-2-5-minimalidad",
+      "title": "5.2.5 — minimalidad",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--4-grow-y-shrink-dos-algoritmos-para-encontrar-el-generating-set-minimo-5-3",
+      "title": "4. Grow y Shrink — dos algoritmos para encontrar el generating set mínimo (5.3)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en 5.3.1-5.3.3"
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-3-1-grow",
+      "title": "5.3.1 — Grow",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-3-2-shrink-enfoque-opuesto",
+      "title": "5.3.2 — Shrink (enfoque opuesto)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-3-3-cuando-greedy-falla-contraejemplo-con-grafos",
+      "title": "5.3.3 — Cuando greedy falla (contraejemplo con grafos)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-minimum-spanning-forest-y-gf-2-5-4",
+      "title": "5. Minimum Spanning Forest y GF(2) (5.4)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en 5.4.1-5.4.3"
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-4-1-definiciones",
+      "title": "5.4.1 — Definiciones",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-4-2-grow-shrink-para-msf-kruskal",
+      "title": "5.4.2 — Grow/Shrink para MSF (= Kruskal)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-4-3-formulacion-en-algebra-lineal-sobre-gf-2",
+      "title": "5.4.3 — Formulación en álgebra lineal sobre GF(2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--6-linear-dependence-el-algebra-detras-de-grow-shrink-5-5-1-5-5-11",
+      "title": "6. Linear Dependence — el álgebra detrás de Grow/Shrink (5.5.1–5.5.11)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en 5.5.1-5.5.6"
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-5-1-superfluous-vector-lemma",
+      "title": "5.5.1 — Superfluous-Vector Lemma",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-5-2-definicion-formal-de-dependencia-lineal",
+      "title": "5.5.2 — Definición formal de dependencia lineal",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-5-3-dependencia-lineal-en-msf-ciclo-en-el-grafo",
+      "title": "5.5.3 — Dependencia lineal en MSF = ciclo en el grafo",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-5-4-propiedades-lemma-5-5-8-subset-y-lemma-5-5-9-span-lemma",
+      "title": "5.5.4 — Propiedades: Lemma 5.5.8 (subset) y Lemma 5.5.9 (Span Lemma)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-5-5-corollary-5-5-10-grow-siempre-produce-independencia",
+      "title": "5.5.5 — Corollary 5.5.10: Grow siempre produce independencia",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--5-5-6-corollary-5-5-11-shrink-siempre-produce-independencia",
+      "title": "5.5.6 — Corollary 5.5.11: Shrink siempre produce independencia",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--7-exchange-lemma-5-5",
+      "title": "7. Exchange Lemma (5.5)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--8-morphing-lemma-y-basis-theorem-6-1",
+      "title": "8. Morphing Lemma y Basis Theorem (6.1)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/basis-theorem-todas-las-bases-mismo-tamano.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--9-dimension-y-rank-6-2",
+      "title": "9. Dimensión y Rank (6.2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/dimension-principle-d1-d2.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/dimension-vs-rank-diferencia.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/rank-theorem-row-column.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--10-direct-sum-6-3",
+      "title": "10. Direct Sum (6.3)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/direct-sum-condicion.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/direct-sum-formula-dimension.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/direct-sum-vs-union.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--11-dimension-y-funciones-lineales-kernel-image-theorem-6-4",
+      "title": "11. Dimension y funciones lineales — Kernel-Image Theorem (6.4)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/kernel-image-aplicar-formula-ejercicio.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/kernel-image-error-tipico-copiar-en-vez-de-restar.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/kernel-image-theorem.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/matriz-invertible-criterio.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/rank-nullity-theorem.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--12-el-annihilator-6-5",
+      "title": "12. El Annihilator (6.5)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/annihilator-definicion.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/annihilator-theorem-doble.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/annihilator-y-null-space.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-basis--13-implementacion-rank-is-independent-is-invertible",
+      "title": "13. Implementación — `rank`, `is_independent`, `is_invertible`",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "declined",
+      "declined_reason": "resumen de implementación, conceptos ya cubiertos en 9/11"
+    },
+    {
+      "slug": "coding-the-matrix-basis--14-ejercicios-resueltos-6-7",
+      "title": "14. Ejercicios resueltos (6.7)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "declined",
+      "declined_reason": "set de ejercicios resueltos, refuerza conceptos ya cubiertos"
+    },
+    {
+      "slug": "coding-the-matrix-basis--15-ejercicios-de-practica-ronda-2026-08-06",
+      "title": "15. Ejercicios de práctica — ronda 2026-08-06",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/independencia-heuristica-resta-antes-de-eliminacion.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/independencia-truco-resta-antes-de-contar.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
+      "card_policy": "declined",
+      "declined_reason": "log de práctica, no un concepto"
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--1-cartesian-product-y-cardinalidad-cap-0-2-p-2",
+      "title": "1. Cartesian product y cardinalidad (Cap 0.2, p.2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--2-la-funcion-cap-0-3-p-2-3",
+      "title": "2. La función (Cap 0.3, p.2-3)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/que-es-una-funcion-en-terminos-de-dicthashmap.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--ejemplos-citados",
+      "title": "Ejemplos citados",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "ejemplos ilustrativos, refuerzan La función"
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--3-notacion-f-d-y-funcion-identidad-cap-0-3-3-0-3-4-p-6",
+      "title": "3. Notación $F^D$ y función identidad (Cap 0.3.3-0.3.4, p.6)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-inverso-funcional-cap-0-3-7-p-7-8",
+      "title": "4. Inverso funcional (Cap 0.3.7, p.7-8)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/inversos-funcionales-fg.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/inversos-funcionales-gf.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/por-que-una-funcion-que-manda-dos-inputs.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--5-cap-4-1-what-is-a-matrix-p-185-189",
+      "title": "5. Cap 4.1 — What is a matrix? (p.185-189)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en 4.1.1-4.1.7"
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-1-1-traditional-matrices",
+      "title": "4.1.1 Traditional matrices",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-1-2-the-matrix-revealed",
+      "title": "4.1.2 The matrix revealed",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-1-3-rows-columns-and-entries",
+      "title": "4.1.3 Rows, columns, and entries",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-1-4-representaciones-en-python-rowdict-coldict",
+      "title": "4.1.4 Representaciones en Python (rowdict / coldict)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-1-4-our-python-implementation-of-matrices-p-189-190-confirmado-en-libro",
+      "title": "4.1.4 Our Python implementation of matrices (p.189-190) — confirmado en libro",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-1-5-identity-matrix-p-190",
+      "title": "4.1.5 Identity matrix (p.190)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-1-6-converting-between-matrix-representations-p-190-191",
+      "title": "4.1.6 Converting between matrix representations (p.190-191)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-1-7-matutil-py-p-191-192",
+      "title": "4.1.7 matutil.py (p.191-192)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "listado de módulo/implementación pendiente, no un concepto"
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--6-cap-4-2-column-space-and-row-space-p-192",
+      "title": "6. Cap 4.2 — Column space and row space (p.192)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--7-cap-4-3-matrices-as-vectors-p-193",
+      "title": "7. Cap 4.3 — Matrices as vectors (p.193)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--8-cap-4-4-transpose-p-194",
+      "title": "8. Cap 4.4 — Transpose (p.194)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--9-cap-4-5-matrix-vector-y-vector-matrix-multiplication-linear-combinations-p-194-200",
+      "title": "9. Cap 4.5 — Matrix-vector y vector-matrix multiplication (linear combinations) (p.194-200)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en 4.5.1-4.5.4"
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-5-1-matrix-vector-m-v",
+      "title": "4.5.1 — matrix-vector (`M*v`)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-5-2-vector-matrix-v-m",
+      "title": "4.5.2 — vector-matrix (`v*M`)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-5-3-formular-expresar-vector-como-combinacion-lineal-como-ecuacion-matriz-vector",
+      "title": "4.5.3 — formular \"expresar vector como combinación lineal\" como ecuación matriz-vector",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-5-4-computational-problem-4-5-13-solve-matrix-vector-equation",
+      "title": "4.5.4 — Computational Problem 4.5.13 (solve matrix-vector equation)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--10-cap-4-6-matrix-vector-multiplication-en-terminos-de-dot-products-p-201-206",
+      "title": "10. Cap 4.6 — Matrix-vector multiplication en términos de dot-products (p.201-206)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en 4.6.1-4.6.6"
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-6-1-definiciones",
+      "title": "4.6.1 — Definiciones",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-6-2-aplicaciones-downsampling-blur-linear-filters",
+      "title": "4.6.2 — Aplicaciones (downsampling, blur, linear filters)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-6-6-needle-in-haystack-como-matrix-vector-circulant-matrix",
+      "title": "4.6.6 — Needle-in-haystack como matrix-vector (circulant matrix)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-6-3-sistema-de-ecuaciones-lineales-como-ecuacion-matriz-vector",
+      "title": "4.6.3 — Sistema de ecuaciones lineales como ecuación matriz-vector",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--11-cap-4-6-4-triangular-systems-and-triangular-matrices-p-206-208-implementacion",
+      "title": "11. Cap 4.6.4 — Triangular systems and triangular matrices (p.206-208) + implementación",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido en 4.6.8-4.6.11"
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-6-8-sistema-triangular-como-a-x-b-conexion-con-cap-2-11",
+      "title": "4.6.8 — Sistema triangular como A*x=b (conexión con Cap 2.11)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-6-9-4-6-10-que-es-triangular-formalmente",
+      "title": "4.6.9/4.6.10 — Qué es \"triangular\" formalmente",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--4-6-11-reordenar-revela-estructura-oculta",
+      "title": "4.6.11 — Reordenar revela estructura oculta",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--implementacion-en-el-proyecto-mat-py",
+      "title": "Implementación en el proyecto (`mat.py`)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "listado de implementación, no un concepto"
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--bug-real-encontrado-documentando-esto-vale-la-pena-recordarlo",
+      "title": "Bug real encontrado documentando esto (vale la pena recordarlo)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--encontrar-y-resolver-problem-4-6-12-completo-end-to-end",
+      "title": "Encontrar Y resolver (Problem 4.6.12 completo, end-to-end)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "ejemplo end-to-end resuelto, refuerza find_triangular_order + triangular_solve"
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--por-que-fuerza-bruta-no-escala-el-algoritmo-real-dulmage-mendelsohn",
+      "title": "Por qué fuerza bruta no escala — el algoritmo real (Dulmage-Mendelsohn)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-fundamentals--12-cap-4-6-5-propiedades-algebraicas-de-matrix-vector-mult-p-208-cierre-cap-4-6",
+      "title": "12. Cap 4.6.5 — Propiedades algebraicas de matrix-vector mult (p.208) — CIERRE Cap 4.6",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--7-0-objetivo-del-capitulo",
+      "title": "7.0 — Objetivo del capítulo",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "declined",
+      "declined_reason": "overview del capítulo, sin contenido propio examinable"
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--7-1-echelon-form",
+      "title": "7.1 — Echelon form",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/echelon-form-definicion.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/echelon-form-triangular-caso-especial.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/gaussian-elim-por-que-completar-columnas.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/row-addition-por-que-cambia-fila.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/row-addition-reversible-no-pierde-info.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--de-naive-a-correcto-7-1-2-7-1-4",
+      "title": "De naive a correcto (7.1.2-7.1.4)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--7-1-5-7-1-6-por-que-el-algoritmo-es-correcto",
+      "title": "7.1.5-7.1.6 — Por qué el algoritmo es correcto",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/corollary-714-por-que-hace-correcto-gauss.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/corollary-714-row-space-invariante.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--7-1-8-7-1-9-cuando-falla-y-pivoting",
+      "title": "7.1.8-7.1.9 — Cuándo falla, y pivoting",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/partial-pivoting-como-evita-swamping.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/pivoting-por-que-existe.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--7-2-gaussian-elimination-sobre-gf-2",
+      "title": "7.2 — Gaussian elimination sobre GF(2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--7-3-existe-m-invertible-tal-que-ma-esta-en-echelon-form",
+      "title": "7.3 — Existe M invertible tal que MA está en echelon form",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--7-4-resolver-ax-b-usando-gaussian-elimination",
+      "title": "7.4 — Resolver Ax=b usando Gaussian elimination",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--7-5-base-del-null-space",
+      "title": "7.5 — Base del null space",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/null-space-basis-via-M.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--7-6-7-8-factoring-integers-rsa-quadratic-sieve",
+      "title": "7.6-7.8 — Factoring integers (RSA, quadratic sieve)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/quadratic-sieve-dependencia-gaussian-elim.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/quadratic-sieve-generar-candidatos.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/quadratic-sieve-obtener-divisor.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-gaussian-elimination--visualizador-interactivo",
+      "title": "Visualizador interactivo",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Gaussian-Elimination.md",
+      "card_policy": "declined",
+      "declined_reason": "nota de tooling/visualización, no un concepto"
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-1-el-fire-engine-problem",
+      "title": "8.1 — El fire engine problem",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "declined",
+      "declined_reason": "planteamiento del problema, resuelto en 8.3.5 — sin hecho propio a memorizar"
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-1-1-norm-properties",
+      "title": "8.1.1 — Norm properties",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/inner-product-no-existe-en-gf2.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/norm-definida-via-dot-product.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-2-inner-product-para-reales-dot-product",
+      "title": "8.2 — Inner product para reales = dot product",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/inner-product-para-vectores-reales.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/norm-real-coincide-con-pitagoras.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-3-orthogonality",
+      "title": "8.3 — Orthogonality",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [
+        {
+          "question": "Ortogonalidad: por qué `<u,v>=0` y no otra condición",
+          "raised_at": "2026-08-10",
+          "status": "resolved",
+          "resolved_at": "2026-08-10",
+          "resolution_ref": "06-Doubts-Resolved/ortogonalidad-por-que-se-define-asi.md",
+          "resolved_by": null
+        }
+      ],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/pythagorean-theorem-para-vectores.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/que-significa-que-dos-vectores-sean-ortogonales.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-3-2-descomposicion-paralela-ortogonal",
+      "title": "8.3.2 — Descomposición paralela + ortogonal",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/descomposicion-paralela-perpendicular.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-3-3-fire-engine-lemma",
+      "title": "8.3.3 — Fire Engine Lemma",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-3-4-como-calcular",
+      "title": "8.3.4 — Cómo calcular σ",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/como-encontrar-proyeccion-ortogonal.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-3-5-solucion-al-fire-engine-problem",
+      "title": "8.3.5 — Solución al fire engine problem",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-3-6-outer-product-y-proyeccion-como-matriz",
+      "title": "8.3.6 — Outer product y proyección como matriz",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-4-lab-machine-learning-wdbc-breast-cancer",
+      "title": "8.4 — Lab: Machine Learning (WDBC breast cancer)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, sin contenido propio examinable"
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-4-1-el-dataset",
+      "title": "8.4.1 — El dataset",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "declined",
+      "declined_reason": "descripción logística del dataset, no un concepto"
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-4-2-8-4-3-hypothesis-class-y-classifier",
+      "title": "8.4.2-8.4.3 — Hypothesis class y classifier",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-4-4-loss-function",
+      "title": "8.4.4 — Loss function",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/algebra-lineal-optimizando-funcion-no-lineal.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-4-5-hill-climbing",
+      "title": "8.4.5 — Hill-climbing",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-4-6-gradient",
+      "title": "8.4.6 — Gradient",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-4-7-gradient-descent-y-step-size",
+      "title": "8.4.7 — Gradient descent y step size",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-inner-product--8-4-12-8-4-13-entrenamiento-real-y-generalizacion",
+      "title": "8.4.12-8.4.13 — Entrenamiento real y generalización",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-0-el-problema-general",
+      "title": "9.0 — El problema general",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-1-proyeccion-ortogonal-a-multiples-vectores",
+      "title": "9.1 — Proyección ortogonal a múltiples vectores",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido real en 9.1.1-9.1.3"
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-1-1-ortogonal-a-un-set",
+      "title": "9.1.1 — Ortogonal a un set",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-1-2-proyeccion-sobre-ortogonal-a-un-vector-space",
+      "title": "9.1.2 — Proyección sobre/ortogonal a un vector space",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-1-3-primer-intento-falla",
+      "title": "9.1.3 — Primer intento (falla)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-2-proyeccion-con-vlist-mutuamente-ortogonal",
+      "title": "9.2 — Proyección con vlist mutuamente ortogonal",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-2-1-prueba-de-correctness-loop-invariant",
+      "title": "9.2.1 — Prueba de correctness (loop invariant)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-2-2-augmented-aug-project-orthogonal",
+      "title": "9.2.2 — Augmented: `aug_project_orthogonal`",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-3-gram-schmidt-construir-generadores-ortogonales",
+      "title": "9.3 — Gram-Schmidt: construir generadores ortogonales",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, el algoritmo real está en 9.3.1"
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-3-1-el-procedure-esto-es-gram-schmidt",
+      "title": "9.3.1 — El procedure (esto ES Gram-Schmidt)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-3-2-prueba-de-correctness-preserva-el-span",
+      "title": "9.3.2 — Prueba de correctness: preserva el span",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--forma-matricial-el-germen-de-qr",
+      "title": "Forma matricial — el germen de QR",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-4-closest-point-in-span-combinando-orthogonalize-project-orthogonal",
+      "title": "9.4 — Closest point in Span (combinando orthogonalize + project_orthogonal)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-5-otros-problemas-resueltos-con-orthogonalize",
+      "title": "9.5 — Otros problemas resueltos con orthogonalize",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido real en 9.5.1-9.5.4"
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-5-1-computing-a-basis",
+      "title": "9.5.1 — Computing a basis",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-5-2-computing-a-subset-basis",
+      "title": "9.5.2 — Computing a subset basis",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-5-3-aug-orthogonalize",
+      "title": "9.5.3 — aug_orthogonalize",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "declined",
+      "declined_reason": "extensión de implementación, mismo patrón ya cubierto por aug_project_orthogonal"
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-5-4-rounding-errors-en-la-practica",
+      "title": "9.5.4 — Rounding errors en la práctica",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-6-orthogonal-complement",
+      "title": "9.6 — Orthogonal complement",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-6-2-complemento-ortogonal-suma-directa",
+      "title": "9.6.2 — Complemento ortogonal + suma directa",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-6-3-normal-a-un-plano-en-r-3",
+      "title": "9.6.3 — Normal a un plano en R^3",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-6-4-conexion-con-null-space-annihilator",
+      "title": "9.6.4 — Conexión con null space / annihilator",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-6-5-normal-dado-por-ecuacion",
+      "title": "9.6.5 — Normal dado por ecuación",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-6-6-computing-the-orthogonal-complement-algoritmo",
+      "title": "9.6.6 — Computing the orthogonal complement (algoritmo)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-7-la-qr-factorization",
+      "title": "9.7 — La QR factorization",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-7-3-requiere-columnas-independientes",
+      "title": "9.7.3 — Requiere columnas independientes",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-8-usando-qr-para-resolver-ax-b",
+      "title": "9.8 — Usando QR para resolver `Ax=b`",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido real en 9.8.1-9.8.5"
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-8-1-9-8-2-caso-cuadrado",
+      "title": "9.8.1-9.8.2 — Caso cuadrado",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-8-3-9-8-5-least-squares-a-con-mas-filas-que-columnas",
+      "title": "9.8.3-9.8.5 — Least-squares (A con más filas que columnas)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-orthogonalization--9-9-aplicaciones-de-least-squares",
+      "title": "9.9 — Aplicaciones de least-squares",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Orthogonalization.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--1-combinacion-lineal-definicion-3-1-1-p-144",
+      "title": "1. Combinación lineal — definición (3.1.1, p.144)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--ejemplo-resuelto-3-1-2-p-144",
+      "title": "Ejemplo resuelto (3.1.2, p.144)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "declined",
+      "declined_reason": "ejercicio resuelto, refuerza Combinación lineal"
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--2-usos-de-combinaciones-lineales-3-1-2-p-144-145",
+      "title": "2. Usos de combinaciones lineales (3.1.2, p.144-145)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--3-ejemplo-manufactura-bill-of-materials",
+      "title": "3. Ejemplo — manufactura (bill of materials)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "declined",
+      "declined_reason": "ejemplo ilustrativo extenso, refuerza Usos de combinaciones lineales"
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--4-implementacion-lin-comb-quiz-3-1-7-p-146",
+      "title": "4. Implementación — lin_comb (Quiz 3.1.7, p.146)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--5-span-3-2-1-p-147-148",
+      "title": "5. Span (3.2.1, p.147-148)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--ejemplo-resuelto-quiz-3-2-2-span-1-1-0-1-sobre-gf-2",
+      "title": "Ejemplo resuelto (Quiz 3.2.2) — Span{[1,1],[0,1]} sobre GF(2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "declined",
+      "declined_reason": "ejercicio resuelto, refuerza Span"
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--6-un-sistema-de-ecuaciones-lineales-implica-otras-ecuaciones-3-2-2-p-150-151",
+      "title": "6. Un sistema de ecuaciones lineales implica otras ecuaciones (3.2.2, p.150-151)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--7-generators-3-2-3-p-151",
+      "title": "7. Generators (3.2.3, p.151)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--8-combinaciones-de-combinaciones-3-2-4-p-152",
+      "title": "8. Combinaciones de combinaciones (3.2.4, p.152)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--9-standard-generators-3-2-5-p-153-154",
+      "title": "9. Standard generators (3.2.5, p.153-154)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--10-geometria-del-span-sobre-r-3-3-1-p-155-157",
+      "title": "10. Geometría del span sobre R (3.3.1, p.155-157)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--11-geometria-de-soluciones-de-sistemas-homogeneos-3-3-2-p-157-158",
+      "title": "11. Geometría de soluciones de sistemas homogéneos (3.3.2, p.157-158)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--12-vector-spaces-que-tienen-en-comun-span-y-solucion-homogenea-3-4-1-p-159",
+      "title": "12. Vector spaces — qué tienen en común span y solución homogénea (3.4.1, p.159)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--13-subspaces-3-4-3-p-162",
+      "title": "13. Subspaces (3.4.3, p.162)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--14-abstract-vector-spaces-3-4-4-p-163-nota-conceptual-no-examinable-en-el-libro",
+      "title": "14. *Abstract vector spaces (3.4.4, p.163) — nota conceptual, no examinable en el libro",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "declined",
+      "declined_reason": "el propio libro lo marca 'no examinable', nota conceptual de contexto"
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--15-affine-spaces-3-5-p-164-169",
+      "title": "15. Affine spaces (3.5, p.164-169)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "declined",
+      "declined_reason": "overview de la sección, contenido real está en 15.1-15.4"
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--15-1-flats-que-no-pasan-por-el-origen-3-5-1",
+      "title": "15.1 Flats que no pasan por el origen (3.5.1)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "declined",
+      "declined_reason": "solo plantea la pregunta, se resuelve en 15.2-15.4"
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--15-2-affine-combinations-3-5-2-definition-3-5-2",
+      "title": "15.2 Affine combinations (3.5.2, Definition 3.5.2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--15-3-affine-spaces-3-5-3-definition-3-5-8",
+      "title": "15.3 Affine spaces (3.5.3, Definition 3.5.8)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vector-space--15-4-representando-affine-space-como-solucion-de-sistema-lineal-no-homogeneo-3-5-4",
+      "title": "15.4 Representando affine space como solución de sistema lineal NO homogéneo (3.5.4)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--1-anecdota-de-apertura-hamilton-vs-gibbs-intro-cap-2-p-79-80",
+      "title": "1. Anécdota de apertura — Hamilton vs. Gibbs (intro Cap 2, p.79-80)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "declined",
+      "declined_reason": "anécdota histórica/contexto, no un hecho técnico a memorizar"
+    },
+    {
+      "slug": "coding-the-matrix-vectors--2-que-es-un-vector-definicion-formal-2-1-p-80-81",
+      "title": "2. Qué es un vector — definición formal (2.1, p.80-81)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--3-los-vectores-son-funciones-2-2-p-81",
+      "title": "3. Los vectores son funciones (2.2, p.81)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/un-vector-de-n-entradas-como-se-interpreta.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--4-que-podemos-representar-con-vectores-2-3-p-84-85",
+      "title": "4. Qué podemos representar con vectores (2.3, p.84-85)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/da-3-ejemplos-de-cosas-que-se-pueden.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--5-suma-de-vectores-y-traslacion-2-4-2-4-1-p-86-87",
+      "title": "5. Suma de vectores y traslación (2.4-2.4.1, p.86-87)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--ejercicio-resuelto-quiz-2-4-2-p-86-87",
+      "title": "Ejercicio resuelto (Quiz 2.4.2, p.86-87)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "declined",
+      "declined_reason": "ejercicio resuelto que refuerza Suma de vectores, no un concepto propio"
+    },
+    {
+      "slug": "coding-the-matrix-vectors--6-suma-generalizada-vector-cero-asociatividad-conmutatividad-2-4-1-2-4-2-p-87-88",
+      "title": "6. Suma generalizada, vector cero, asociatividad/conmutatividad (2.4.1-2.4.2, p.87-88)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/por-que-la-suma-de-vectores-es-automaticamente.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--7-vectores-como-flechas-2-4-3-p-88",
+      "title": "7. Vectores como flechas (2.4.3, p.88)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--visualizacion-suma-como-tip-to-tail-p-89-90",
+      "title": "Visualización — suma como \"tip-to-tail\" (p.89-90)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "declined",
+      "declined_reason": "visualización de la suma, redundante con el concepto de suma de vectores"
+    },
+    {
+      "slug": "coding-the-matrix-vectors--ejercicio-resuelto-2-4-7-p-90-dibujar-2-4-1-2",
+      "title": "Ejercicio resuelto (2.4.7, p.90) — dibujar $[-2,4]+[1,2]$",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "declined",
+      "declined_reason": "ejercicio resuelto, refuerza suma de vectores"
+    },
+    {
+      "slug": "coding-the-matrix-vectors--8-multiplicacion-escalar-vector-2-5-p-90-91",
+      "title": "8. Multiplicación escalar-vector (2.5, p.90-91)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/2123-102030-cual-es-la-precedencia-de-operadores.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--9-combinaciones-convexas-2-6-1-2-6-3-p-94-97",
+      "title": "9. Combinaciones convexas (2.6.1-2.6.3, p.94-97)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/en-el-ejemplo-de-las-caras-promediadas-example.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/nombra-2-lugares-en-mldev-donde-reaparece-la.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/que-es-una-combinacion-convexa-de-dos-vectores.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--ejemplo-que-lo-hace-click-promediar-caras-example-2-6-10-p",
+      "title": "Ejemplo que lo hace click — promediar caras (Example 2.6.10, p.??)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "declined",
+      "declined_reason": "ejemplo ilustrativo, refuerza combinaciones convexas"
+    },
+    {
+      "slug": "coding-the-matrix-vectors--10-dot-product-2-9-p-110-115",
+      "title": "10. Dot-product (2.9, p.~110-115)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/que-es-el-dot-product-de-dos-d-vectores-u.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/repaso-2026-07-03-costquantity-costo-total-que-patron-general.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/tenes-costprecio-por-unidad-y-quantitycantidad-de-cada.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--10-5-propiedades-algebraicas-del-dot-product-2-9-8-p-123-124",
+      "title": "10.5 Propiedades algebraicas del dot-product (2.9.8, p.123-124)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/2026-07-03-por-que-uv-uv-en-general-problem.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/dot-product-commutativity.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/dot-product-distributivity.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/dot-product-homogeneity.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "coding-the-matrix-vectors--11-dot-product-sobre-gf-2-parity-bit-2-9-5",
+      "title": "11. Dot-product sobre GF(2) — parity bit (2.9.5)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/dot-product-sobre-gf2-que-representa-uv-cuando-u.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/por-que-el-dot-product-con-all-ones-sobre-gf2.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/repaso-2026-07-03-gf2-uv-con-uall-ones-el-resultado.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-axler-fundamentals--1-subespacios-seccion-1c-p-18-24",
+      "title": "1. Subespacios (Sección 1C, p.18-24)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/es-xyzr3-xyz5-subespacio-por-que.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/subespacio-condicion-1-cero.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/subespacio-condicion-2-suma.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/subespacio-condicion-3-escalar.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Axler-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-axler-fundamentals--ejercicio-resuelto-cuales-de-estos-son-subespacios-de-f3",
+      "title": "Ejercicio resuelto — ¿cuáles de estos son subespacios de F³?",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Axler-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "ejercicio resuelto que refuerza Subespacios, no un concepto propio"
+    },
+    {
+      "slug": "linear-algebra-axler-fundamentals--2-independencia-lineal-seccion-2a-p-31-33",
+      "title": "2. Independencia lineal (Sección 2A, p.31-33)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/dos-vectores-vw-son-linealmente-independientes-que-significa.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Axler-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-axler-fundamentals--3-bases-seccion-2b-p-39-43",
+      "title": "3. Bases (Sección 2B, p.39-43)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/base-condicion-1-independencia.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/base-condicion-2-span.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Axler-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-axler-fundamentals--4-dimension-seccion-2c-p-44-49",
+      "title": "4. Dimensión (Sección 2C, p.44-49)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/12-4-y-7-56-son-independientes-en-r3-pero.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/por-que-dimension-es-un-concepto-valido-y.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/si-u-es-subespacio-de-v-y-dim.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Axler-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-axler-fundamentals--5-mapas-lineales-seccion-3a-p-52-56",
+      "title": "5. Mapas lineales (Sección 3A, p.52-56)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/txyz-2x-4y3zb-6xcxyz-bajo-que-condicion-es-t.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/txyz-por-que-c-distinto-cero-rompe-linealidad.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Axler-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-axler-fundamentals--ejercicio-resuelto-cuando-t-es-lineal",
+      "title": "Ejercicio resuelto — ¿cuándo T es lineal?",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Axler-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "ejercicio resuelto que refuerza Mapas lineales, no un concepto propio"
+    },
+    {
+      "slug": "linear-algebra-basics--my-notes-ch-1-3",
+      "title": "My Notes (ch. 1–3)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "declined",
+      "declined_reason": "encabezado contenedor, sin contenido propio — vive en las subsecciones"
+    },
+    {
+      "slug": "linear-algebra-basics--vectores-3-definiciones",
+      "title": "Vectores — 3 definiciones",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--2-operaciones-fundamentales",
+      "title": "2 Operaciones fundamentales",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--span-y-vectores-base",
+      "title": "Span y vectores base",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--transformaciones-lineales-y-matrices",
+      "title": "Transformaciones Lineales y Matrices",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--quiz-session-2026-06-26",
+      "title": "Quiz session — 2026-06-26",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "declined",
+      "declined_reason": "log de repaso Q&A, no un concepto"
+    },
+    {
+      "slug": "linear-algebra-basics--formulas-de-referencia-rapida",
+      "title": "Formulas de referencia rápida",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "declined",
+      "declined_reason": "hoja de referencia, redundante con las fórmulas ya cubiertas en los conceptos"
+    },
+    {
+      "slug": "linear-algebra-basics--ch-4-matrix-multiplication-as-composition-2026-06-27",
+      "title": "Ch 4 — Matrix Multiplication as Composition (2026-06-27)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/what-does-multiplying-two-matrices-represent-geometrically.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/what-is-the-dimension-rule-for-multiplying-matrices.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/why-does-in-general.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-5-3d-linear-transformations-2026-06-27",
+      "title": "Ch 5 — 3D Linear Transformations (2026-06-27)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-6-the-determinant-2026-06-27",
+      "title": "Ch 6 — The Determinant (2026-06-27)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/what-does-deta-0-mean-geometrically-and-for.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/what-does-mean-intuitively.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/what-is-the-determinant-of-a-matrix-geometrically.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-7-inverse-matrices-column-space-null-space-2026-06-27",
+      "title": "Ch 7 — Inverse Matrices, Column Space, Null Space (2026-06-27)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/if-deta-0-does-ax-v-have-a-unique-solution.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/null-space-definicion.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/null-space-det-cero-vs-no-cero.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/what-is-the-formula-for-the-inverse-of.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/what-is-the-rank-of-a-matrix.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-8-nonsquare-matrices-2026-06-27",
+      "title": "Ch 8 — Nonsquare Matrices (2026-06-27)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/if-is-a-neural-network-weight-matrix-with.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/what-does-a-32-matrix-do-geometrically.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-9-dot-products-and-duality-2026-06-29",
+      "title": "Ch 9 — Dot Products and Duality (2026-06-29)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/cosine-similarity-calculo.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/cosine-similarity-interpretacion.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/dado-v-2-0-y-w-1-1.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/explica-dualidad-en-una-oracion.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/por-que-en-attention-de-transformers-se-usan.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/que-significa-geometricamente-que-vw-0.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/que-tipo-de-resultado-produce-el-producto-punto.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/si-u-08-06-y-lo-uso-como.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/vector-unitario-definicion.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-10-cross-products-2026-06-29",
+      "title": "Ch 10 — Cross Products (2026-06-29)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/para-que-dimensiones-esta-definido-el-producto-cruz.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/que-representa-geometricamente-v-w.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/que-tipo-de-resultado-produce-el-producto-cruz.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-11-cross-product-como-dualidad-2026-06-29",
+      "title": "Ch 11 — Cross Product como Dualidad (2026-06-29)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/2026-07-22-derivacion-de-vw-por-dualidad-ch11-cuales.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/2026-07-22-vw-p-geometricamente-p-es-perpendicular-a.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/derivacion-crossproduct-paso-comparar-coeficientes.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/derivacion-crossproduct-paso-setup-f.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/derivacion-crossproduct-resultado-final.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/por-que-el-determinante-con-i-j-k.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-12-cramer-s-rule-2026-07-28",
+      "title": "Ch 12 — Cramer's Rule (2026-07-28)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-13-change-of-basis-2026-07-28",
+      "title": "Ch 13 — Change of Basis (2026-07-28)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--traducir-un-vector",
+      "title": "Traducir un vector",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "declined",
+      "declined_reason": "mecánica de traducción ya cubierta por Ch13 y el sandwich A⁻¹MA"
+    },
+    {
+      "slug": "linear-algebra-basics--traducir-una-transformacion-el-sandwich-a-1ma",
+      "title": "Traducir una transformación — el sandwich A⁻¹MA",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-14-eigenvectors-and-eigenvalues-2026-08-05",
+      "title": "Ch 14 — Eigenvectors and Eigenvalues (2026-08-05)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--derivando-el-calculo-det-a-i-0",
+      "title": "Derivando el cálculo — det(A − λI) = 0",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-15-truco-rapido-para-calcular-autovalores-2-2-mean-mean2-product",
+      "title": "Ch 15 — Truco rápido para calcular autovalores (2×2) — mean ± √(mean²-product)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--diagonalizacion-base-de-autovectores",
+      "title": "Diagonalización — base de autovectores",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--aplicacion-practica-fibonacci-via-eigenbasis",
+      "title": "Aplicación práctica — Fibonacci vía eigenbasis",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--ch-16-abstract-vector-spaces-2026-08-07",
+      "title": "Ch 16 — Abstract Vector Spaces (2026-08-07)",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--la-pregunta-central-que-es-un-vector",
+      "title": "La pregunta central: qué ES un vector",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "declined",
+      "declined_reason": "framing introductorio, redundante con Ch16 y los 8 axiomas"
+    },
+    {
+      "slug": "linear-algebra-basics--funciones-como-vectores",
+      "title": "Funciones como vectores",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--transformaciones-lineales-de-funciones",
+      "title": "Transformaciones lineales de funciones",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--dar-coordenadas-al-espacio-de-polinomios",
+      "title": "Dar coordenadas al espacio de polinomios",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--la-derivada-como-matriz-infinita",
+      "title": "La derivada como matriz infinita",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--mismo-concepto-nombre-distinto-segun-el-contexto",
+      "title": "Mismo concepto, nombre distinto según el contexto",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "linear-algebra-basics--los-8-axiomas-de-un-espacio-vectorial",
+      "title": "Los 8 axiomas de un espacio vectorial",
+      "unit": "phase-0",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--1-distribucion-de-probabilidad-discreta-0-4-1-p-12",
+      "title": "1. Distribución de probabilidad discreta (0.4.1, p.12)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--2-eventos-y-suma-de-probabilidades-0-4-2-p-14",
+      "title": "2. Eventos y suma de probabilidades (0.4.2, p.14)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--3-aplicar-una-funcion-a-un-input-aleatorio-0-4-3-p-14",
+      "title": "3. Aplicar una función a un input aleatorio (0.4.3, p.14)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--4-funciones-invertibles-preservan-la-forma-de-la-distribucion-0-4-3-0-4-5-p-15-18",
+      "title": "4. Funciones invertibles preservan la forma de la distribución (0.4.3-0.4.5, p.15-18)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/si-aplicas-una-funcion-invertible-a-un-input.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--5-construccion-de-un-espacio-de-probabilidad-6-1",
+      "title": "5. Construcción de un espacio de probabilidad (6.1)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--ejercicio-example-6-1-monedas",
+      "title": "Ejercicio — Example 6.1 (monedas $/£)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "ejercicio resuelto, refuerza espacio de probabilidad"
+    },
+    {
+      "slug": "probability-fundamentals--6-probabilidad-vs-estadistica-6-1-3",
+      "title": "6. Probabilidad vs estadística (6.1.3)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--7-discrete-vs-continuous-probabilities-6-2",
+      "title": "7. Discrete vs continuous probabilities (6.2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--8-joint-marginal-y-conditional-probability-6-2-1",
+      "title": "8. Joint, marginal y conditional probability (6.2.1)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--ejercicio-example-6-2",
+      "title": "Ejercicio — Example 6.2",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "ejercicio resuelto, refuerza joint/marginal/conditional"
+    },
+    {
+      "slug": "probability-fundamentals--9-continuous-probabilities-pdf-y-cdf-6-2-2-6-2-3",
+      "title": "9. Continuous probabilities — pdf y cdf (6.2.2–6.2.3)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/cdf-que-pregunta-responde.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/pdf-vs-pmf-que-representa-la-altura.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--10-sum-rule-product-rule-y-bayes-theorem-6-3",
+      "title": "10. Sum Rule, Product Rule y Bayes' Theorem (6.3)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/bayes-theorem-derivalo-y-nombra-cada-termino.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/product-rule-formula-y-ejemplo-ml.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/sum-rule-formula-y-otro-nombre.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--11-expected-value-mean-median-mode-6-4-1-parte-1",
+      "title": "11. Expected value, mean, median, mode (6.4.1 parte 1)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/expected-value-vs-promedio-simple.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/mediana-vs-media-cual-es-mas-robusta.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--12-covariance-variance-covariance-matrix-correlation-6-4-1-parte-2",
+      "title": "12. Covariance, variance, covariance matrix, correlation (6.4.1 parte 2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/correlacion-formula-y-rango.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/covariance-matrix-diagonal-y-fuera-de-diagonal.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/covariance-matrix-pca.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/covariance-raw-score-formula.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/variance-como-covarianza-de-si-misma.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--13-empirical-mean-covariance-6-4-2",
+      "title": "13. Empirical mean/covariance (6.4.2)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/empirical-mean-covariance-numpy-gotcha.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/empirical-vs-population-mean-covariance.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--14-tres-expresiones-de-la-varianza-6-4-3",
+      "title": "14. Tres expresiones de la varianza (6.4.3)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/variance-raw-score-por-que-una-sola-pasada.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--15-sums-y-transformaciones-afines-de-random-variables-6-4-4",
+      "title": "15. Sums y transformaciones afines de random variables (6.4.4)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/variance-de-x-mas-y-cuando-importa-covarianza.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--16-statistical-independence-i-i-d-conditional-independence-6-4-5",
+      "title": "16. Statistical independence, i.i.d., conditional independence (6.4.5)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/iid-que-significa-cada-parte.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/independencia-covarianza-cero-no-implica.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--17-inner-products-de-random-variables-correlacion-como-coseno-6-4-6",
+      "title": "17. Inner products de random variables — correlación como coseno (6.4.6)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/correlacion-como-coseno-del-angulo.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--ejercicios-de-sesion-2026-08-16-dado-cargado-tabla-de-logs-numpy",
+      "title": "Ejercicios de sesión 2026-08-16 (dado cargado, tabla de logs, numpy)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "log de ejercicios de sesión, refuerza conceptos ya cubiertos"
+    },
+    {
+      "slug": "probability-fundamentals--para-developer-resumen",
+      "title": "Para developer — resumen",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "resumen/cheat-sheet, redundante con los conceptos individuales"
+    },
+    {
+      "slug": "probability-fundamentals--repaso-2026-08-14-framing-100-dev",
+      "title": "Repaso 2026-08-14 — framing 100% dev",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "repaso con analogías, redundante con los conceptos ya cubiertos"
+    },
+    {
+      "slug": "probability-fundamentals--todavia-falta-roadmap-phase-0",
+      "title": "Todavía falta (roadmap Phase 0)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "declined",
+      "declined_reason": "nota de roadmap/planning, no un concepto"
+    },
+    {
+      "slug": "probability-fundamentals--18-bayes-visual-3blue1brown-essence-of-probability-kahneman-tversky",
+      "title": "18. Bayes visual — 3Blue1Brown \"Essence of probability\" (Kahneman & Tversky)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--caso-steve-base-rate-neglect-tversky-kahneman-science-1974",
+      "title": "Caso Steve — base-rate neglect (Tversky & Kahneman, *Science* 1974)",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--caso-linda-conjunction-fallacy-mismo-par-de-autores-linda-problem",
+      "title": "Caso Linda — conjunction fallacy (mismo par de autores, \"Linda problem\")",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "needed",
+      "declined_reason": null
+    }
+  ]
+}

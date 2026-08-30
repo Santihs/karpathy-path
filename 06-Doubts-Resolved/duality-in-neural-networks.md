@@ -17,3 +17,5 @@ Cross product en sí: uso mínimo en ML (solo 3D — gráficos, robótica, RL co
 ## Fuentes
 - [Mastering PyTorch Linear Layers: A Comprehensive Guide](https://www.myscale.com/blog/pytorch-linear-layer-data-driven-analysis/)
 - [Fully Connected Layer vs. Convolutional Layer: Explained](https://builtin.com/machine-learning/fully-connected-layer)
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 9 — Dot Products and Duality (2026-06-29)`

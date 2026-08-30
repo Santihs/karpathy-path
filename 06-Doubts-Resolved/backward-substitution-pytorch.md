@@ -35,3 +35,5 @@ Nuestro `triangular_solve_n`/`triangular_solve` (en `05-Projects/coding-the-matr
 - [How does torch.linalg.solve work under the hood? — PyTorch Forums](https://discuss.pytorch.org/t/how-does-torch-linalg-solve-work-under-the-hood/203330)
 - [torch.linalg.lu_factor — PyTorch docs](https://docs.pytorch.org/docs/stable/generated/torch.linalg.lu_factor.html)
 - Klein, *Coding the Matrix*, Sec. 2.11 (PDF local, verificado con pdftotext)
+
+Ref: `02-Topics/Coding-the-Matrix-Fundamentals.md — 11. Cap 4.6.4 — Triangular systems and triangular matrices (p.206-208) + implementación`

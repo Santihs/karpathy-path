@@ -30,3 +30,5 @@ No fue diseñado para redes neuronales — se aplicó porque "entrenar un modelo
 - [Iterative methods for linear systems of equations: A brief historical journey — arXiv](https://arxiv.org/pdf/1908.01083)
 - [A Gentle Introduction to torch.autograd — PyTorch docs](https://docs.pytorch.org/tutorials/beginner/blitz/autograd_tutorial.html)
 - Klein, *Coding the Matrix*, Sección 8.4.6-8.4.7 (PDF local)
+
+Ref: `02-Topics/Coding-the-Matrix-Inner-Product.md — 8.4.7 — Gradient descent y step size`

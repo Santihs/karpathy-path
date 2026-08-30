@@ -25,3 +25,5 @@ source_pdf: "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra
 - [nn.Linear in PyTorch: Shapes, Bias, and Examples — Kanaries docs](https://docs.kanaries.net/topics/Python/nn-linear)
 - [Linear Classifiers and the Perceptron — CMU 10-601 slides](https://www.cs.cmu.edu/~tom/10601_sp08/slides/perceptron-2-4-2008.pdf)
 - Klein, *Coding the Matrix*, Sección 8.4.3 (PDF local)
+
+Ref: `02-Topics/Coding-the-Matrix-Inner-Product.md — 8.4.2-8.4.3 — Hypothesis class y classifier`

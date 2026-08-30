@@ -13,4 +13,4 @@ Marginal vs conditional probability — ¿cuál es la diferencia clave en el den
 
 Marginal `P(X=xi)` divide por la población TOTAL (N). Conditional `P(Y=yj | X=xi)` divide por el subtotal YA FILTRADO (count de X=xi), no por N total — el denominador cambia porque ya restringiste el universo.
 
-Ref: `02-Topics/Probability-Fundamentals.md — Parte 2, sección 8`
+Ref: `02-Topics/Probability-Fundamentals.md — 8. Joint, marginal y conditional probability (6.2.1)`

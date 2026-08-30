@@ -21,3 +21,5 @@ Podar directo los píxeles arruina la imagen (Strategy 1 en Klein daba manchas).
 - [Magnitude-Based Weight Pruning — Emergent Mind](https://www.emergentmind.com/topics/magnitude-based-weight-pruning)
 - [The State of Sparsity in Deep Neural Networks (arXiv)](https://arxiv.org/pdf/1902.09574)
 - [JPEG DCT Coefficients Overview — Emergent Mind](https://www.emergentmind.com/topics/jpeg-discrete-cosine-transform-dct-coefficients)
+
+Ref: `02-Topics/Coding-the-Matrix-Basis.md — 2. First look at lossy compression (5.2)`

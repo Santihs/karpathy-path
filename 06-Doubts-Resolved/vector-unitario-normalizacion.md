@@ -29,3 +29,5 @@ Cuando 3B1B pregunta "¿dónde aterrizan î y ĵ?" usando û, que sea unitario e
 ## Fuentes
 - [Unit vector — Wikipedia](https://en.wikipedia.org/wiki/Unit_vector)
 - [Normalization | Introduction to Linear Algebra — FreeText Library](https://www.freetext.org/Introduction_to_Linear_Algebra/Basic_Vector_Operations/Normalization/)
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 9 — Dot Products and Duality (2026-06-29)`

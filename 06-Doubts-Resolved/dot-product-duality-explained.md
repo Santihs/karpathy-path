@@ -58,3 +58,5 @@ La división cancela el |v| que el dot product mete de más. Sin dividir, `v·w`
 **Chequeo numérico** (v=[2,0], w=[1,1]): `v·w = 2·1+0·1 = 2`, `|v|=2`, `comp = 2/2 = 1`. Verificación geométrica directa: v apunta en eje x puro, entonces la sombra de w sobre esa dirección es simplemente la componente x de w, que es 1. Coincide.
 
 Fuente verificada: [Scalar projection — Wikipedia](https://en.wikipedia.org/wiki/Scalar_projection) confirma `comp_v(w) = (v·w)/|v|` como fórmula estándar de proyección escalar (a veces con valor absoluto de |v| si se quiere magnitud sin signo, pero la versión con signo es la estándar en este contexto de duality).
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 9 — Dot Products and Duality (2026-06-29)`

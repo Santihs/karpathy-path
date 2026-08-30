@@ -25,3 +25,5 @@ Ver derivación visual completa en [[cross-product-duality-derivation-2026-07-22
 
 ## Fuentes
 - [Cross products in the light of linear transformations | Chapter 11, Essence of linear algebra — 3Blue1Brown (YouTube)](https://www.youtube.com/watch?v=BaM7OCEm3G0)
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 11 — Cross Product como Dualidad (2026-06-29)`

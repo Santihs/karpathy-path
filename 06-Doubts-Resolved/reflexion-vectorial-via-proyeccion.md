@@ -28,3 +28,5 @@ Geométricamente: proyectás (llegás al pie sobre la línea), y seguís de larg
 ## Fuentes
 - [Vector reflection at a surface — Sunshine's Homepage](https://www.sunshine2k.de/articles/coding/vectorreflection/vectorreflection.html)
 - [11.7 Vector Reflections — Contemporary Calculus](https://www.contemporarycalculus.com/dh/Calculus_all/CC11_7_VectorReflections.pdf)
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 9 — Dot Products and Duality (2026-06-29)`

@@ -28,3 +28,5 @@ Esa es la fórmula de Cramer, derivada sin álgebra — solo geometría de área
 ## Fuentes
 - [Cramer's rule, explained geometrically | 3Blue1Brown](https://www.3blue1brown.com/lessons/cramers-rule/)
 - [Cramer's rule - Wikipedia](https://en.wikipedia.org/wiki/Cramer's_rule)
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 12 — Cramer's Rule (2026-07-28)`

@@ -72,3 +72,5 @@ Falla explícito con mensaje claro, en vez de dejar que un `ZeroDivisionError` g
 
 - [[backward-substitution-pytorch]] — para qué sirve, y cómo lo usa `torch.linalg.solve` (LAPACK getrf/getrs)
 - `05-Projects/coding-the-matrix/tests/test_triangular.py::test_triangular_solve_n_zero_pivot_raises` — test que verifica el assert
+
+Ref: `02-Topics/Coding-the-Matrix-Fundamentals.md — 11. Cap 4.6.4 — Triangular systems and triangular matrices (p.206-208) + implementación`

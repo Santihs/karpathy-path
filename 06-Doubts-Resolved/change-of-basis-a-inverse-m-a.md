@@ -31,3 +31,5 @@ Cita textual verificada:
 ## Fuentes
 - [Change of basis | 3Blue1Brown](https://www.3blue1brown.com/lessons/change-of-basis/)
 - [Change of basis | Essence of linear algebra, chapter 13 — YouTube](https://www.youtube.com/watch?v=P2LTAUO1TdA)
+
+Ref: `02-Topics/Linear-Algebra-Basics.md — Ch 13 — Change of Basis (2026-07-28)`

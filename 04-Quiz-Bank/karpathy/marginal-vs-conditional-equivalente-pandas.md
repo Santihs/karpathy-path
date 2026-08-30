@@ -12,4 +12,4 @@ Dá el equivalente en pandas de marginal vs conditional probability.
 
 marginal = `count(X==x1) / total_rows`; conditional = `count(X==x1 and Y==y1) / count(X==x1)`.
 
-Ref: `02-Topics/Probability-Fundamentals.md — Parte 2, sección 8`
+Ref: `02-Topics/Probability-Fundamentals.md — 8. Joint, marginal y conditional probability (6.2.1)`

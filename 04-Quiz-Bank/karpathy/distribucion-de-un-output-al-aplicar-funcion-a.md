@@ -13,4 +13,4 @@ noteId: 1786682559951
 
 groupby + sum: por cada outcome, sumás su probabilidad al bucket de `f(outcome)`. `out[f(outcome)] += p` para cada `(outcome, p)` del dict original. Si dos outcomes distintos caen en el mismo output, sus probabilidades se suman ahí.
 
-Ref: `02-Topics/Probability-Fundamentals.md — Parte 1, sección 3`
+Ref: `02-Topics/Probability-Fundamentals.md — 3. Aplicar una función a un input aleatorio (0.4.3, p.14)`

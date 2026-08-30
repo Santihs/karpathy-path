@@ -26,3 +26,5 @@ Vector space = (set de vectores, field, +, ·) — Axler también generaliza sob
 ## Fuente
 
 Verificado leyendo directo el PDF local (pdftotext), TOC Cap 1-2 y texto del Problem 5.14.14 — no memoria, no web (libro completo ya en el vault).
+
+Ref: `02-Topics/Coding-the-Matrix-Vectors.md — 2. Qué es un vector — definición formal (2.1, p.80-81)`

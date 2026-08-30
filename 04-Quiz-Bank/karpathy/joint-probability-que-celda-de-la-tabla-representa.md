@@ -12,4 +12,4 @@ Joint probability P(X=xi, Y=yj) — ¿qué celda de la tabla representa y cómo 
 
 Una celda específica de la grilla (intersección exacta de X=xi con Y=yj), dividida por N total: `n_ij / N`. Es "WHERE X=xi AND Y=yj", no una suma de fila/columna.
 
-Ref: `02-Topics/Probability-Fundamentals.md — Parte 2, sección 8`
+Ref: `02-Topics/Probability-Fundamentals.md — 8. Joint, marginal y conditional probability (6.2.1)`

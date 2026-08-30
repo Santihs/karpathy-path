@@ -38,3 +38,5 @@ El punto pedagógico del ejemplo (Shrink saca v4 y v3 por ser redundantes, y v1,
 
 ## Fuentes
 - Klein, *Coding the Matrix* (2013), Cap 5.3.2, pág. 276 — Example 5.3.2 (verificado línea por línea contra el PDF del curso)
+
+Ref: `02-Topics/Coding-the-Matrix-Basis.md — 5.3.2 — Shrink (enfoque opuesto)`
