@@ -2,7 +2,7 @@
 tags: [phase-0, math, probability, coding-the-matrix, mml-book]
 status: learning
 first_learned: 2026-07-01
-last_reviewed: 2026-08-16
+last_reviewed: 2026-09-09
 confidence: 4/5
 source_pdf: "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
 source_pdf_2: "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
@@ -12,7 +12,7 @@ source_pdf_2: "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.
 
 Source: *Coding the Matrix* (1st ed.), Philip N. Klein — Sección 0.4 (p.12-18)
 
-**Status del roadmap:** `probability_distributions_expectation` y `probability_cross_entropy_softmax` siguen `not_started` en Phase 0 — esta nota es el arranque (prob. discreta básica), falta expectation, cross-entropy y softmax en sesión dedicada.
+**Status del roadmap:** `probability_distributions_expectation` está `done_needs_review` en Phase 0; `probability_cross_entropy_softmax` sigue `not_started`. Las secciones 6.2.2–6.4 ya fueron cubiertas; falta retomar Gaussian distribution (6.5) y estudiar cross-entropy/softmax con una fuente externa.
 
 ## 1. Distribución de probabilidad discreta (0.4.1, p.12)
 
@@ -246,6 +246,13 @@ Conecta directo con [[Coding-the-Matrix-Fundamentals]] — mismo inner product/n
 - **Dado cargado** (P(6)=0.5, resto 0.1 c/u): $\mathbb{E}[X]=4.5$, $\mathbb{V}[X]=\mathbb{E}[X^2]-(\mathbb{E}[X])^2=23.5-20.25=3.25$.
 - **Tabla de logs** (GET/POST × 200/404): covarianza, correlación e independencia resueltos en secciones 12 y 16 arriba.
 - **numpy** (`np.cov`, `np.corrcoef` con 20 puntos $y\approx 2x+\text{ruido}$): confirmó estructura de matriz cov/corr — correlación 0.96 (relación lineal fuerte a propósito). Ver script generado en sesión.
+
+## Repaso 2026-09-09 — recuperación de probabilidad
+
+- Sesión de 30 minutos: recuperación guiada de PMF, CDF, PDF, expected value, variance, standard deviation, covariance, correlation, independence, i.i.d. y Bayes.
+- **Qué hizo click:** en una variable continua la PDF es densidad, no probabilidad puntual; la probabilidad es área sobre un intervalo. En Bayes, el posterior cuenta qué fracción de los casos que contienen la evidencia pertenece a la hipótesis (`10/14` en el filtro de spam), y el prior se actualiza según qué tan discriminativa es la evidencia.
+- **Dificultades:** el recuerdo inicial fue débil para PDF vs. probabilidad, expected value, variance e i.i.d.; covariance/correlation y los cuatro términos de Bayes necesitaron reconstrucción guiada.
+- No se agregaron cards: el repaso evaluó comprensión y recuperación de cards/conceptos existentes. El siguiente paso es retomar Gaussian distribution (6.5).
 
 ---
 
