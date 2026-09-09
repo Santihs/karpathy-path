@@ -85,7 +85,16 @@
       ],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "La compresión con \"coordenadas + poda\" de Klein Cap 5 = JPEG y pruning de redes neuronales",
+          "raised_at": "2026-07-17",
+          "status": "resolved",
+          "resolved_at": "2026-07-17",
+          "resolution_ref": "06-Doubts-Resolved/compresion-basis-jpeg-pruning-ml.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
       "card_policy": "declined",
@@ -247,7 +256,16 @@
       ],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Klein Example 5.3.2 — \"Span B = R³\" es una errata del libro",
+          "raised_at": "2026-07-18",
+          "status": "resolved",
+          "resolved_at": "2026-07-18",
+          "resolution_ref": "06-Doubts-Resolved/klein-example-5-3-2-span-errata.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Coding-the-Matrix-Basis.md",
       "card_policy": "needed",
@@ -1305,7 +1323,24 @@
       ],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Sustitución hacia atrás — para qué sirve y si PyTorch la usa",
+          "raised_at": "2026-07-03",
+          "status": "resolved",
+          "resolved_at": "2026-07-03",
+          "resolution_ref": "06-Doubts-Resolved/backward-substitution-pytorch.md",
+          "resolved_by": null
+        },
+        {
+          "question": "Pivote cero en backward substitution — visual + dónde entra el dot-product",
+          "raised_at": "2026-07-03",
+          "status": "resolved",
+          "resolved_at": "2026-07-03",
+          "resolution_ref": "06-Doubts-Resolved/triangular-solve-zero-pivot.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Coding-the-Matrix-Fundamentals.md",
       "card_policy": "declined",
@@ -2050,7 +2085,16 @@
       ],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Classifier lineal (dot product + signo) — ¿es lo mismo que hace PyTorch?",
+          "raised_at": "2026-08-07",
+          "status": "resolved",
+          "resolved_at": "2026-08-07",
+          "resolution_ref": "06-Doubts-Resolved/linear-classifier-perceptron-pytorch.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
       "card_policy": "needed",
@@ -2131,7 +2175,16 @@
       ],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "De dónde viene gradient descent — no fue inventado para IA",
+          "raised_at": "2026-08-08",
+          "status": "resolved",
+          "resolved_at": "2026-08-08",
+          "resolution_ref": "06-Doubts-Resolved/gradient-descent-history-origin.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Coding-the-Matrix-Inner-Product.md",
       "card_policy": "needed",
@@ -2797,7 +2850,16 @@
       ],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "¿Qué es el \"span\" de un conjunto de vectores?",
+          "raised_at": "2026-07-17",
+          "status": "resolved",
+          "resolved_at": "2026-07-17",
+          "resolution_ref": "06-Doubts-Resolved/span-de-vectores.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Coding-the-Matrix-Vector-Space.md",
       "card_policy": "needed",
@@ -3103,7 +3165,16 @@
       ],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Vec vs GF2 — por qué son clases separadas",
+          "raised_at": "2026-07-03",
+          "status": "resolved",
+          "resolved_at": "2026-07-03",
+          "resolution_ref": "06-Doubts-Resolved/vec-vs-gf2-field-separation.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Coding-the-Matrix-Vectors.md",
       "card_policy": "needed",
@@ -3382,6 +3453,30 @@
       "evidence": [],
       "doubts": [],
       "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/haystack-len9-needle6-dotproducts.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/haystack-len9-needle6-posiciones.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/needle-in-haystack-matching-con-vectores-1-que-significa-que.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
         {
           "path": "04-Quiz-Bank/karpathy/que-es-el-dot-product-de-dos-d-vectores-u.md",
           "quality": "unreviewed",
@@ -3846,8 +3941,25 @@
       "sources": [],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Determinante real vs. \"determinante\" mnemotécnico del cross product",
+          "raised_at": "2026-06-30",
+          "status": "resolved",
+          "resolved_at": "2026-06-30",
+          "resolution_ref": "06-Doubts-Resolved/determinante-vs-cross-product-mnemonic.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/cual-es-la-diferencia-entre-determinante-real-ch6.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
         {
           "path": "04-Quiz-Bank/karpathy/what-does-deta-0-mean-geometrically-and-for.md",
           "quality": "unreviewed",
@@ -3968,7 +4080,40 @@
       "sources": [],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Producto punto y dualidad — explicación verificada",
+          "raised_at": "2026-06-30",
+          "status": "resolved",
+          "resolved_at": "2026-06-30",
+          "resolution_ref": "06-Doubts-Resolved/dot-product-duality-explained.md",
+          "resolved_by": null
+        },
+        {
+          "question": "Cómo funciona duality (ch9) en ML real",
+          "raised_at": "2026-06-30",
+          "status": "resolved",
+          "resolved_at": "2026-06-30",
+          "resolution_ref": "06-Doubts-Resolved/duality-in-neural-networks.md",
+          "resolved_by": null
+        },
+        {
+          "question": "Reflejar un vector = 2×proyección - vector original",
+          "raised_at": "2026-08-07",
+          "status": "resolved",
+          "resolved_at": "2026-08-07",
+          "resolution_ref": "06-Doubts-Resolved/reflexion-vectorial-via-proyeccion.md",
+          "resolved_by": null
+        },
+        {
+          "question": "Vector unitario y no-unitario — normalización",
+          "raised_at": "2026-07-22",
+          "status": "resolved",
+          "resolved_at": "2026-07-22",
+          "resolution_ref": "06-Doubts-Resolved/vector-unitario-normalizacion.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [
         {
           "path": "04-Quiz-Bank/karpathy/cosine-similarity-calculo.md",
@@ -4054,7 +4199,16 @@
       "sources": [],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "¿Para qué sirve el cross product? (mundo real y ML)",
+          "raised_at": "2026-06-30",
+          "status": "resolved",
+          "resolved_at": "2026-06-30",
+          "resolution_ref": "06-Doubts-Resolved/cross-product-real-world-ml-uses.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [
         {
           "path": "04-Quiz-Bank/karpathy/para-que-dimensiones-esta-definido-el-producto-cruz.md",
@@ -4092,7 +4246,16 @@
       "sources": [],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Cross product: derivación por dualidad vs. lectura geométrica \"área × perpendicular\"",
+          "raised_at": "2026-07-22",
+          "status": "resolved",
+          "resolved_at": "2026-07-22",
+          "resolution_ref": "06-Doubts-Resolved/cross-product-derivacion-vs-interpretacion.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [
         {
           "path": "04-Quiz-Bank/karpathy/2026-07-22-derivacion-de-vw-por-dualidad-ch11-cuales.md",
@@ -4154,7 +4317,16 @@
       "sources": [],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Cramer's rule: shear (no rotación), quién la creó, y por qué importa si Gauss es más rápido",
+          "raised_at": "2026-07-28",
+          "status": "resolved",
+          "resolved_at": "2026-07-28",
+          "resolution_ref": "06-Doubts-Resolved/cramers-rule-shear-not-rotation.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
       "card_policy": "needed",
@@ -4167,7 +4339,16 @@
       "sources": [],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Change of basis: por qué grid y language van en direcciones opuestas, y qué hace el sandwich A⁻¹MA",
+          "raised_at": "2026-07-28",
+          "status": "resolved",
+          "resolved_at": "2026-07-28",
+          "resolution_ref": "06-Doubts-Resolved/change-of-basis-a-inverse-m-a.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
       "card_policy": "needed",
@@ -4206,7 +4387,16 @@
       "sources": [],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "¿Por qué λv se reescribe como (λI)v?",
+          "raised_at": "2026-08-05",
+          "status": "resolved",
+          "resolved_at": "2026-08-05",
+          "resolution_ref": "06-Doubts-Resolved/eigen-lambda-i-trick.md",
+          "resolved_by": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Linear-Algebra-Basics.md",
       "card_policy": "needed",
@@ -4385,7 +4575,16 @@
       "prerequisites": [],
       "evidence": [],
       "doubts": [],
-      "card_refs": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/distribucion-de-probabilidad-que-es-en-terminos-de.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
       "notes_ref": "02-Topics/Probability-Fundamentals.md",
       "card_policy": "needed",
       "declined_reason": null
@@ -4429,7 +4628,16 @@
       "prerequisites": [],
       "evidence": [],
       "doubts": [],
-      "card_refs": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/distribucion-de-un-output-al-aplicar-funcion-a.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
       "notes_ref": "02-Topics/Probability-Fundamentals.md",
       "card_policy": "needed",
       "declined_reason": null
@@ -4452,6 +4660,14 @@
       "evidence": [],
       "doubts": [],
       "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/funcion-invertible-aplicada-a-input-uniforme-que.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
         {
           "path": "04-Quiz-Bank/karpathy/si-aplicas-una-funcion-invertible-a-un-input.md",
           "quality": "unreviewed",
@@ -4482,7 +4698,16 @@
       "prerequisites": [],
       "evidence": [],
       "doubts": [],
-      "card_refs": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/random-variable-que-es-realmente-no-es-aleatoria.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
       "notes_ref": "02-Topics/Probability-Fundamentals.md",
       "card_policy": "needed",
       "declined_reason": null
@@ -4548,7 +4773,24 @@
       "prerequisites": [],
       "evidence": [],
       "doubts": [],
-      "card_refs": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/pmf-vs-cdf-diferencia-y-por-que-continuo-necesita.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/por-que-continuo-necesita-cdf-en-vez-de-pmf.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
       "notes_ref": "02-Topics/Probability-Fundamentals.md",
       "card_policy": "needed",
       "declined_reason": null
@@ -4570,7 +4812,32 @@
       "prerequisites": [],
       "evidence": [],
       "doubts": [],
-      "card_refs": [],
+      "card_refs": [
+        {
+          "path": "04-Quiz-Bank/karpathy/joint-probability-que-celda-de-la-tabla-representa.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/marginal-vs-conditional-cual-es-la-diferencia-clave.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        },
+        {
+          "path": "04-Quiz-Bank/karpathy/marginal-vs-conditional-equivalente-pandas.md",
+          "quality": "unreviewed",
+          "flagged_reason": null,
+          "reviewed_at": null,
+          "reviewer_verdict": null,
+          "lapses_at_review": null
+        }
+      ],
       "notes_ref": "02-Topics/Probability-Fundamentals.md",
       "card_policy": "needed",
       "declined_reason": null
