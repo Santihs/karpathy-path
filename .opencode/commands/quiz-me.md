@@ -18,3 +18,14 @@ or save-new-question steps. Those extensions are vault-specific by design.
 4. Update scheduling for that question's `srs:` line right after grading, write it back into the file immediately: correct means `interval = round(interval * ease)`, `ease = min(3.0, ease + 0.1)`; partial means `interval = max(1, round(interval * 0.5))`, ease unchanged; incorrect means `interval = 1`, `ease = max(1.3, ease - 0.2)`, `lapses += 1`; then set `due = today + interval days`, `last_seen = today`.
 5. At the end: give a score, flag topics that need review based on incorrect/partial answers, and show the next one or two upcoming `due` dates.
 
+<!-- quiron:shared-quiz-me-evidence:start -->
+4. When the user passes this vault's self-explain gate (correct or partial,
+   according to the vault-specific grading rules), persist the explanation as
+   Quiron evidence:
+   - Save the user's explanation in the vault's normal explanation location.
+   - Use a real vault-relative path for that explanation; never use a placeholder.
+   - Run `uv run --directory C:\SANTIAGO\quiron quiron evidence --add --vault <this vault> --card <card_path> --kind explained --ref <explanation_path>`.
+   - Add `--scope <scope>` when the explanation covers only part of the concept.
+   - If no explanation file was written, do not record `explained` evidence.
+   - If the card is not mapped to a concept, report that Quiron skipped the record.
+<!-- quiron:shared-quiz-me-evidence:end -->
