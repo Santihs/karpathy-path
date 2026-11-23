@@ -1,0 +1,3 @@
+{"id": "26b978ab6a6e8b10", "kind": "duda", "text": "pregunta sin resolver", "source_log": "03-Daily-Logs/_template.md", "processed": false}
+{"id": "3bf9be6c60834e65", "kind": "concepto", "text": "nombre del concepto — por que importa / con que conecta", "source_log": "03-Daily-Logs/_template.md", "processed": false}
+{"id": "83538a5b5f407b1a", "kind": "aplicado", "text": "concepto — donde lo usaste (ej: scripts/pca.py)", "source_log": "03-Daily-Logs/_template.md", "processed": false}

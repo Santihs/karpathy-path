@@ -13,6 +13,10 @@ One note per hands-on build: what was built, what broke, what was learned debugg
 - [ ] Minimal coding agent from scratch (Phase 6)
 - [ ] Deployed model on HF Spaces with Gradio UI (Phase 7)
 
+## External courses
+
+- [ ] Taller de Machine Learning HubIA 2026 — `05-Projects/hubia-ml-2026/` (started 2026-11-17)
+
 ## Format for project notes
 
 ```markdown

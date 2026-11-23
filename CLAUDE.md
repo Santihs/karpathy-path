@@ -114,6 +114,12 @@ No `srs:` comment — once synced, **Anki owns scheduling** entirely in its own 
 - **Formulas with subscripts/notation the chat can't render (e.g. `v_y`, `w_z`): generate a local HTML file in `07-Visuals/`**, not a Claude Artifact (Artifacts are hosted on claude.ai's servers, external to this repo — even private ones don't live in git with everything else). Write a self-contained standalone `.html` (own `<style>`, no CDN fonts/scripts, real `<sub>`/`<sup>` tags for subscripts, light+dark theme via `prefers-color-scheme`), name it `07-Visuals/<topic>-<YYYY-MM-DD>.html`, and it gets committed with the rest of the session's changes. Open locally in a browser (`xdg-open`/`open`) — never publish it externally.
 - **Bash tool output never shows ANSI/color in this chat** — confirmed permanent Claude Code limitation, no setting fixes it. Don't design explanations around color/`rich` output for anything shown here; `rich` is fine only for scripts I run in my own separate terminal.
 
+## 5b. External Course: HubIA ML 2026
+
+- Hub: `05-Projects/hubia-ml-2026/README.md`. One note per class in `clases/NN-YYYY-MM-DD.md` from `clases/_template.md`.
+- Use quiron callouts (`[!concepto]`, `[!duda]`, `[!aplicado]`) inline; concepts land in `02-Topics/`, cards in `04-Quiz-Bank/karpathy/` with `Ref:` to the class note or topic.
+- Course work counts as study time (log hours in progress.json); it supplements, never replaces, the roadmap phases.
+
 ## 6. Hard Rules
 
 - **SaaS project is out of scope.** If I mention it, acknowledge and redirect.
