@@ -22,6 +22,7 @@ esté sólido, se convierte en cards Anki (`04-Quiz-Bank/karpathy/`).
 | # | Fecha | Tema | Nota | Topics enlazados |
 |---|-------|------|------|------------------|
 | 01 | 2026-11-17 | Unidad 1: regresión lineal/logística, GD, métricas | [[clases/01-2026-11-17]] | |
+| 02 | 2026-11-24 | Unidad 2: KNN, árboles de decisión, ensemble | [[clases/02-2026-11-24]] | |
 
 ## Actividades evaluativas
 

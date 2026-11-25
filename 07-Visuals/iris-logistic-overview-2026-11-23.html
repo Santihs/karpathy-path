@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iris y regresión logística</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1d1d1b;--muted:#666;--card:#fff;--line:#ddd;--c0:#2b7bb9;--c1:#e08a1e;--c2:#2e9e5b;--acc:#b8396b}
+@media (prefers-color-scheme:dark){:root{--bg:#16171a;--fg:#e8e8e3;--muted:#9a9a95;--card:#1f2024;--line:#333;--c0:#5aa6e0;--c1:#f0a64a;--c2:#5cc98a;--acc:#e46a9a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+main{max-width:880px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.7rem;margin:.2em 0}
+h2{font-size:1.2rem;margin-top:2.2em;border-bottom:1px solid var(--line);padding-bottom:.3em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+.muted{color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:right}
+th:last-child,td:last-child{text-align:left}
+svg{width:100%;height:auto;display:block}
+svg text{fill:var(--fg);font:12px system-ui,sans-serif}
+.ax{stroke:var(--muted);stroke-width:1}
+.grid{stroke:var(--line);stroke-width:1}
+.legend span{display:inline-block;margin-right:16px;font-size:.9rem}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:640px){.cols{grid-template-columns:1fr}}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.step{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:.9rem}
+.arrow{color:var(--muted)}
+select{font:inherit;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:2px 6px}
+a{color:var(--acc)}
+code{background:var(--line);padding:1px 5px;border-radius:4px;font-size:.88em}
+</style>
+</head>
+<body>
+<main>
+<h1>Iris y regresión logística</h1>
+<p class="muted">HubIA ML 2026 · tarea 1 · explicación visual (sin resolver la tarea)</p>
+
+<h2>1. Cómo son los datos</h2>
+<p>150 flores. Cada fila son 4 medidas en cm, y la etiqueta es la especie. El modelo recibe las 4 medidas (<b>X</b>) y tiene que adivinar la especie (<b>y</b>).</p>
+<div class="card"><table id="tbl"></table><p class="muted" style="margin:.6em 0 0">Muestra de 2 filas por especie (son 50 de cada una).</p></div>
+
+<h2>2. Mirarlos en 2D</h2>
+<p>Elige dos de las 4 medidas para los ejes. Fíjate en que <b>setosa</b> queda separada de las otras dos, y en que <b>versicolor</b> y <b>virginica</b> se mezclan un poco. Ahí es donde el modelo se va a equivocar.</p>
+<div class="card">
+ <div>Eje X <select id="sx"></select> &nbsp; Eje Y <select id="sy"></select></div>
+ <svg id="sc" viewBox="0 0 640 400"></svg>
+ <div class="legend"><span><i class="dot" style="background:var(--c0)"></i>setosa</span><span><i class="dot" style="background:var(--c1)"></i>versicolor</span><span><i class="dot" style="background:var(--c2)"></i>virginica</span></div>
+</div>
+
+<h2>3. Regresión lineal vs. logística</h2>
+<div class="cols">
+ <div class="card"><b>Lineal (clase 01)</b>
+  <svg viewBox="0 0 300 200"><line class="ax" x1="30" y1="170" x2="290" y2="170"/><line class="ax" x1="30" y1="10" x2="30" y2="170"/>
+  <g id="lin"></g><line x1="30" y1="160" x2="290" y2="25" stroke="var(--acc)" stroke-width="2.5"/>
+  <text x="160" y="192" text-anchor="middle">x</text><text x="8" y="90">y</text></svg>
+  <p>Predice un <b>número</b> que puede ir de −∞ a +∞, como un precio o una temperatura.</p></div>
+ <div class="card"><b>Logística (esta tarea)</b>
+  <svg viewBox="0 0 300 200"><line class="ax" x1="30" y1="170" x2="290" y2="170"/><line class="ax" x1="30" y1="10" x2="30" y2="170"/>
+  <line class="grid" x1="30" y1="30" x2="290" y2="30" stroke-dasharray="4"/><line class="grid" x1="30" y1="100" x2="290" y2="100" stroke-dasharray="4"/>
+  <text x="10" y="34">1</text><text x="2" y="104">0.5</text><text x="14" y="174">0</text>
+  <path id="sig" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <text x="160" y="192" text-anchor="middle">w·x + b</text></svg>
+  <p>Hace la misma suma ponderada, pero la pasa por la <b>sigmoide</b>, que la aplasta a una <b>probabilidad</b> entre 0 y 1. Con 3 clases se usa <b>softmax</b>, que da 3 probabilidades que suman 1. Gana la clase con la probabilidad más alta.</p></div>
+</div>
+
+<h2>4. Los pasos que pide la tarea</h2>
+<div class="steps">
+ <span class="step">Cargar iris</span><span class="arrow">→</span>
+ <span class="step">Separar train / test<br><small class="muted">p. ej. 80 / 20</small></span><span class="arrow">→</span>
+ <span class="step">Entrenar con train</span><span class="arrow">→</span>
+ <span class="step">Predecir sobre test</span><span class="arrow">→</span>
+ <span class="step">Accuracy + matriz de confusión</span><span class="arrow">→</span>
+ <span class="step">Informe PDF</span>
+</div>
+<div class="card"><b>¿Por qué separar train y test?</b> Un modelo puede memorizar los datos con los que entrenó. El test son flores que nunca vio, así que simula el mundo real. La exactitud (accuracy) es <code>aciertos / total</code> medida <i>en el test</i>.</div>
+
+<h2>5. Qué gráficos poner en el PDF</h2>
+<div class="cols">
+ <div class="card"><b>a) Exploración</b><br>Un scatter como el de arriba, o un <code>pairplot</code> de seaborn con las 4×4 combinaciones. Muestra que el problema es separable.</div>
+ <div class="card"><b>b) Matriz de confusión</b><br>Una tabla de 3×3: real vs. predicho. La diagonal son los aciertos y lo de fuera de la diagonal son las confusiones. Esqueleto (los números salen de tu modelo):
+  <table style="margin-top:8px"><tr><th></th><th>pred setosa</th><th>pred versic.</th><th>pred virgin.</th></tr>
+  <tr><td>real setosa</td><td>✓</td><td>·</td><td>·</td></tr><tr><td>real versic.</td><td>·</td><td>✓</td><td>?</td></tr><tr><td>real virgin.</td><td>·</td><td>?</td><td>✓</td></tr></table></div>
+ <div class="card"><b>c) Accuracy train vs. test</b><br>Dos barras. Si train es mucho mayor que test, el modelo está sobreajustando (overfitting).</div>
+ <div class="card"><b>d) Fronteras de decisión (opcional)</b><br>Usa solo 2 features y colorea las regiones del plano según la clase predicha. Es el gráfico más visual para explicar qué aprendió el modelo.</div>
+</div>
+<p class="muted">Estructura del informe: Introducción (dataset y objetivo) → Metodología (pasos de arriba) → Resultados (gráficos b y c) → Conclusiones (qué clases confunde y por qué).</p>
+
+<h2>Fuentes</h2>
+<ul>
+ <li><a href="https://archive.ics.uci.edu/dataset/53/iris">UCI Machine Learning Repository: Iris</a>, la página original del dataset (Fisher, 1936)</li>
+ <li><a href="https://scikit-learn.org/stable/auto_examples/datasets/plot_iris_dataset.html">scikit-learn: The Iris Dataset</a>, con gráficos de ejemplo</li>
+ <li><a href="https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression">scikit-learn: Logistic regression</a>, la documentación del modelo</li>
+</ul>
+</main>
+<script>
+const D=[[5.1, 3.5, 1.4, 0.2, 0], [4.9, 3.0, 1.4, 0.2, 0], [4.7, 3.2, 1.3, 0.2, 0], [4.6, 3.1, 1.5, 0.2, 0], [5.0, 3.6, 1.4, 0.2, 0], [5.4, 3.9, 1.7, 0.4, 0], [4.6, 3.4, 1.4, 0.3, 0], [5.0, 3.4, 1.5, 0.2, 0], [4.4, 2.9, 1.4, 0.2, 0], [4.9, 3.1, 1.5, 0.1, 0], [5.4, 3.7, 1.5, 0.2, 0], [4.8, 3.4, 1.6, 0.2, 0], [4.8, 3.0, 1.4, 0.1, 0], [4.3, 3.0, 1.1, 0.1, 0], [5.8, 4.0, 1.2, 0.2, 0], [5.7, 4.4, 1.5, 0.4, 0], [5.4, 3.9, 1.3, 0.4, 0], [5.1, 3.5, 1.4, 0.3, 0], [5.7, 3.8, 1.7, 0.3, 0], [5.1, 3.8, 1.5, 0.3, 0], [5.4, 3.4, 1.7, 0.2, 0], [5.1, 3.7, 1.5, 0.4, 0], [4.6, 3.6, 1.0, 0.2, 0], [5.1, 3.3, 1.7, 0.5, 0], [4.8, 3.4, 1.9, 0.2, 0], [5.0, 3.0, 1.6, 0.2, 0], [5.0, 3.4, 1.6, 0.4, 0], [5.2, 3.5, 1.5, 0.2, 0], [5.2, 3.4, 1.4, 0.2, 0], [4.7, 3.2, 1.6, 0.2, 0], [4.8, 3.1, 1.6, 0.2, 0], [5.4, 3.4, 1.5, 0.4, 0], [5.2, 4.1, 1.5, 0.1, 0], [5.5, 4.2, 1.4, 0.2, 0], [4.9, 3.1, 1.5, 0.2, 0], [5.0, 3.2, 1.2, 0.2, 0], [5.5, 3.5, 1.3, 0.2, 0], [4.9, 3.6, 1.4, 0.1, 0], [4.4, 3.0, 1.3, 0.2, 0], [5.1, 3.4, 1.5, 0.2, 0], [5.0, 3.5, 1.3, 0.3, 0], [4.5, 2.3, 1.3, 0.3, 0], [4.4, 3.2, 1.3, 0.2, 0], [5.0, 3.5, 1.6, 0.6, 0], [5.1, 3.8, 1.9, 0.4, 0], [4.8, 3.0, 1.4, 0.3, 0], [5.1, 3.8, 1.6, 0.2, 0], [4.6, 3.2, 1.4, 0.2, 0], [5.3, 3.7, 1.5, 0.2, 0], [5.0, 3.3, 1.4, 0.2, 0], [7.0, 3.2, 4.7, 1.4, 1], [6.4, 3.2, 4.5, 1.5, 1], [6.9, 3.1, 4.9, 1.5, 1], [5.5, 2.3, 4.0, 1.3, 1], [6.5, 2.8, 4.6, 1.5, 1], [5.7, 2.8, 4.5, 1.3, 1], [6.3, 3.3, 4.7, 1.6, 1], [4.9, 2.4, 3.3, 1.0, 1], [6.6, 2.9, 4.6, 1.3, 1], [5.2, 2.7, 3.9, 1.4, 1], [5.0, 2.0, 3.5, 1.0, 1], [5.9, 3.0, 4.2, 1.5, 1], [6.0, 2.2, 4.0, 1.0, 1], [6.1, 2.9, 4.7, 1.4, 1], [5.6, 2.9, 3.6, 1.3, 1], [6.7, 3.1, 4.4, 1.4, 1], [5.6, 3.0, 4.5, 1.5, 1], [5.8, 2.7, 4.1, 1.0, 1], [6.2, 2.2, 4.5, 1.5, 1], [5.6, 2.5, 3.9, 1.1, 1], [5.9, 3.2, 4.8, 1.8, 1], [6.1, 2.8, 4.0, 1.3, 1], [6.3, 2.5, 4.9, 1.5, 1], [6.1, 2.8, 4.7, 1.2, 1], [6.4, 2.9, 4.3, 1.3, 1], [6.6, 3.0, 4.4, 1.4, 1], [6.8, 2.8, 4.8, 1.4, 1], [6.7, 3.0, 5.0, 1.7, 1], [6.0, 2.9, 4.5, 1.5, 1], [5.7, 2.6, 3.5, 1.0, 1], [5.5, 2.4, 3.8, 1.1, 1], [5.5, 2.4, 3.7, 1.0, 1], [5.8, 2.7, 3.9, 1.2, 1], [6.0, 2.7, 5.1, 1.6, 1], [5.4, 3.0, 4.5, 1.5, 1], [6.0, 3.4, 4.5, 1.6, 1], [6.7, 3.1, 4.7, 1.5, 1], [6.3, 2.3, 4.4, 1.3, 1], [5.6, 3.0, 4.1, 1.3, 1], [5.5, 2.5, 4.0, 1.3, 1], [5.5, 2.6, 4.4, 1.2, 1], [6.1, 3.0, 4.6, 1.4, 1], [5.8, 2.6, 4.0, 1.2, 1], [5.0, 2.3, 3.3, 1.0, 1], [5.6, 2.7, 4.2, 1.3, 1], [5.7, 3.0, 4.2, 1.2, 1], [5.7, 2.9, 4.2, 1.3, 1], [6.2, 2.9, 4.3, 1.3, 1], [5.1, 2.5, 3.0, 1.1, 1], [5.7, 2.8, 4.1, 1.3, 1], [6.3, 3.3, 6.0, 2.5, 2], [5.8, 2.7, 5.1, 1.9, 2], [7.1, 3.0, 5.9, 2.1, 2], [6.3, 2.9, 5.6, 1.8, 2], [6.5, 3.0, 5.8, 2.2, 2], [7.6, 3.0, 6.6, 2.1, 2], [4.9, 2.5, 4.5, 1.7, 2], [7.3, 2.9, 6.3, 1.8, 2], [6.7, 2.5, 5.8, 1.8, 2], [7.2, 3.6, 6.1, 2.5, 2], [6.5, 3.2, 5.1, 2.0, 2], [6.4, 2.7, 5.3, 1.9, 2], [6.8, 3.0, 5.5, 2.1, 2], [5.7, 2.5, 5.0, 2.0, 2], [5.8, 2.8, 5.1, 2.4, 2], [6.4, 3.2, 5.3, 2.3, 2], [6.5, 3.0, 5.5, 1.8, 2], [7.7, 3.8, 6.7, 2.2, 2], [7.7, 2.6, 6.9, 2.3, 2], [6.0, 2.2, 5.0, 1.5, 2], [6.9, 3.2, 5.7, 2.3, 2], [5.6, 2.8, 4.9, 2.0, 2], [7.7, 2.8, 6.7, 2.0, 2], [6.3, 2.7, 4.9, 1.8, 2], [6.7, 3.3, 5.7, 2.1, 2], [7.2, 3.2, 6.0, 1.8, 2], [6.2, 2.8, 4.8, 1.8, 2], [6.1, 3.0, 4.9, 1.8, 2], [6.4, 2.8, 5.6, 2.1, 2], [7.2, 3.0, 5.8, 1.6, 2], [7.4, 2.8, 6.1, 1.9, 2], [7.9, 3.8, 6.4, 2.0, 2], [6.4, 2.8, 5.6, 2.2, 2], [6.3, 2.8, 5.1, 1.5, 2], [6.1, 2.6, 5.6, 1.4, 2], [7.7, 3.0, 6.1, 2.3, 2], [6.3, 3.4, 5.6, 2.4, 2], [6.4, 3.1, 5.5, 1.8, 2], [6.0, 3.0, 4.8, 1.8, 2], [6.9, 3.1, 5.4, 2.1, 2], [6.7, 3.1, 5.6, 2.4, 2], [6.9, 3.1, 5.1, 2.3, 2], [5.8, 2.7, 5.1, 1.9, 2], [6.8, 3.2, 5.9, 2.3, 2], [6.7, 3.3, 5.7, 2.5, 2], [6.7, 3.0, 5.2, 2.3, 2], [6.3, 2.5, 5.0, 1.9, 2], [6.5, 3.0, 5.2, 2.0, 2], [6.2, 3.4, 5.4, 2.3, 2], [5.9, 3.0, 5.1, 1.8, 2]];
+const F=["largo sépalo","ancho sépalo","largo pétalo","ancho pétalo"],N=["setosa","versicolor","virginica"],C=["var(--c0)","var(--c1)","var(--c2)"];
+const tbl=document.getElementById("tbl");
+tbl.innerHTML="<tr>"+F.map(f=>"<th>"+f+"</th>").join("")+"<th>especie</th></tr>"+[0,1,50,51,100,101].map(i=>"<tr>"+D[i].slice(0,4).map(v=>"<td>"+v+"</td>").join("")+'<td><i class="dot" style="background:'+C[D[i][4]]+'"></i>'+N[D[i][4]]+"</td></tr>").join("");
+const sx=document.getElementById("sx"),sy=document.getElementById("sy");
+F.forEach((f,i)=>{sx.add(new Option(f,i));sy.add(new Option(f,i))});sx.value=2;sy.value=3;
+const NS="http://www.w3.org/2000/svg";
+function el(t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e}
+function draw(){const sv=document.getElementById("sc");sv.innerHTML="";const a=+sx.value,b=+sy.value;
+ const xs=D.map(r=>r[a]),ys=D.map(r=>r[b]);const x0=Math.floor(Math.min(...xs)),x1=Math.ceil(Math.max(...xs)),y0=Math.floor(Math.min(...ys)),y1=Math.ceil(Math.max(...ys));
+ const L=50,R=620,T=15,B=360,px=v=>L+(v-x0)/(x1-x0)*(R-L),py=v=>B-(v-y0)/(y1-y0)*(B-T);
+ for(let v=x0;v<=x1;v++){sv.append(el("line",{class:"grid",x1:px(v),x2:px(v),y1:T,y2:B}));const t=el("text",{x:px(v),y:B+16,"text-anchor":"middle"});t.textContent=v;sv.append(t)}
+ for(let v=y0;v<=y1;v++){sv.append(el("line",{class:"grid",x1:L,x2:R,y1:py(v),y2:py(v)}));const t=el("text",{x:L-8,y:py(v)+4,"text-anchor":"end"});t.textContent=v;sv.append(t)}
+ let t=el("text",{x:(L+R)/2,y:392,"text-anchor":"middle"});t.textContent=F[a]+" (cm)";sv.append(t);
+ t=el("text",{x:14,y:(T+B)/2,transform:`rotate(-90 14 ${(T+B)/2})`,"text-anchor":"middle"});t.textContent=F[b]+" (cm)";sv.append(t);
+ D.forEach(r=>{const c=el("circle",{cx:px(r[a])+(Math.random()-.5)*4,cy:py(r[b])+(Math.random()-.5)*4,r:4.5,fill:C[r[4]],"fill-opacity":.75});const ti=el("title",{});ti.textContent=N[r[4]];c.append(ti);sv.append(c)})}
+sx.onchange=sy.onchange=draw;draw();
+let p="";for(let i=0;i<=100;i++){const z=-6+12*i/100,x=30+260*i/100,y=170-140/(1+Math.exp(-z));p+=(i?"L":"M")+x+" "+y}document.getElementById("sig").setAttribute("d",p);
+const g=document.getElementById("lin");[[50,150],[80,135],[110,128],[140,110],[170,100],[200,80],[230,72],[260,50]].forEach(([x,y])=>g.append(el("circle",{cx:x,cy:y,r:4,fill:"var(--muted)"})));
+</script>
+</body>
+</html>

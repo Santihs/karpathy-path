@@ -1,0 +1,176 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+
+\lstset{basicstyle=\ttfamily\small,backgroundcolor=\color{gray!8},frame=single,
+  rulecolor=\color{gray!40},keywordstyle=\color{blue!60!black},language=Python,
+  columns=fullflexible,showstringspaces=false}
+
+\title{Clasificando Iris con Regresión Logística\\[2pt]\large HubIA ML 2026 · Tarea 1}
+\author{Santiago Huanacu Sanchez}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Introducción}
+La idea es armar un clasificador que, dadas 4 medidas de una flor (largo y ancho del sépalo y del pétalo), prediga a qué especie pertenece: \textit{setosa}, \textit{versicolor} o \textit{virginica}.
+
+Usé el dataset \textbf{Iris} (Fisher, 1936), que viene incluido en scikit-learn: 150 flores (50 por especie), 4 medidas en cm y la especie codificada como \texttt{0, 1, 2}.
+
+El modelo es \textbf{regresión logística}, que es lo que pide la tarea. Igual encaja bien con el problema: es clasificación multiclase, las especies se separan bastante bien con fronteras rectas (sección~\ref{sec:eda}) y el modelo permite ver qué medidas usa para decidir.
+
+\section{Mirando los datos}\label{sec:eda}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.72\textwidth]{figs/scatter-petalos.pdf}
+  \caption{Largo vs.\ ancho del pétalo, coloreado por especie (dataset completo).}
+  \label{fig:scatter}
+\end{figure}
+
+Antes de entrenar grafiqué largo vs.\ ancho del pétalo (figura~\ref{fig:scatter}) y se ven dos cosas claras:
+\begin{itemize}
+  \item \textbf{Setosa} queda totalmente aislada (pétalos $< 2$ cm). Hay un hueco vacío entre ella y el resto: es \textbf{linealmente separable}.
+  \item \textbf{Versicolor y virginica} se pisan en una zona ($\text{petal length} \approx 4.5$–$5.2$ cm, $\text{petal width} \approx 1.5$–$1.8$ cm). Ahí no existe una línea recta que las separe perfecto.
+\end{itemize}
+Con esto ya se puede anticipar que, si el modelo se equivoca, va a ser entre versicolor y virginica.
+
+\section{Cómo lo implementé}
+
+\subsection{Carga de datos}
+Con \texttt{load\_iris()} obtengo $X \in \mathbb{R}^{150 \times 4}$ (las medidas) e $y \in \{0,1,2\}^{150}$ (la especie de cada flor).
+
+\subsection{Separar train y test}
+Separé 70\% para entrenar (105 flores) y 30\% para test (45 flores):
+\begin{lstlisting}
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.3, shuffle=True)
+\end{lstlisting}
+\begin{itemize}
+  \item \texttt{shuffle=True} es clave: $y$ viene ordenado por especie. Sin mezclar, el test sería solo virginica.
+  \item El modelo \textbf{nunca ve} el test durante el entrenamiento; es lo que permite medir si generaliza o solo memorizó.
+  \item El test quedó con 18 setosa, 11 versicolor y 16 virginica: no perfectamente balanceado porque no usé \texttt{stratify=y}. Para este dataset no afecta mucho, pero es algo a mejorar.
+\end{itemize}
+
+\subsection{Entrenamiento}
+Creé el modelo con \texttt{LogisticRegression()} y lo entrené con \texttt{fit(X\_train, y\_train)}.
+
+\textbf{Cómo decide el modelo.} Para cada especie tiene una ``receta'': un peso por cada medida. Cuando le llega una flor, multiplica sus medidas por esos pesos y suma, y así obtiene un puntaje por especie (qué tanto se parece la flor a cada una). Después convierte esos puntajes en porcentajes que suman 100\% y se queda con el más alto.
+
+Por ejemplo, para una versicolor real con medidas $[5.9,\ 2.8,\ 4.3,\ 1.3]$:
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lrr}
+    \toprule
+    Especie & Puntaje & Probabilidad \\
+    \midrule
+    setosa     & $-2.07$ & 1\% \\
+    versicolor & $+2.29$ & \textbf{91\%} \\
+    virginica  & $-0.14$ & 8\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+Predice versicolor con un 91\% de confianza.
+
+\textbf{Qué hace el entrenamiento.} Entrenar es encontrar esos pesos. El proceso es un ciclo:
+\begin{enumerate}
+  \item Arranca con todos los pesos en 0, así que al principio da 33\% a cada especie (adivina).
+  \item Predice las 105 flores de entrenamiento.
+  \item Mide qué tan mal le fue, mirando qué probabilidad le dio a la especie correcta de cada flor.
+  \item Ajusta un poco cada peso en la dirección que reduce ese error.
+  \item Repite hasta que el error ya no baja.
+\end{enumerate}
+Los pesos finales son los que se ven en la sección 4.3. Este proceso usa \textbf{solo} el set de entrenamiento; el de test se guarda para la evaluación.
+
+\subsection{Predicción y evaluación}
+Con \texttt{predict(X\_test)} saqué las predicciones y evalué con:
+\begin{itemize}
+  \item \textbf{Accuracy}: porcentaje de aciertos.
+  \item \textbf{Matriz de confusión}: qué especies se confunden entre sí.
+\end{itemize}
+Un detalle: al principio probé MSE y $R^2$, pero no tienen sentido acá. Las etiquetas \texttt{0, 1, 2} son categorías, no números: equivocarse de setosa a virginica no es ``el doble de malo'' que de setosa a versicolor.
+
+\section{Resultados}
+
+\subsection{Accuracy}
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    Set & Accuracy & Aciertos \\
+    \midrule
+    Train & 0.971 & 102 / 105 \\
+    Test  & 0.978 & 44 / 45 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Exactitud en entrenamiento y test.}
+\end{table}
+Train y test dan prácticamente lo mismo: \textbf{no hay overfitting}. Que test salga incluso un poco más alto es casualidad: con 45 muestras, una flor de diferencia mueve el número $\approx 2.2$ puntos.
+
+\subsection{Matriz de confusión}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{figs/matriz-confusion.pdf}
+  \caption{Matriz de confusión sobre el set de test (filas: real, columnas: predicho).}
+  \label{fig:cm}
+\end{figure}
+Setosa sale perfecta (18/18) y virginica también (16/16). El único error es \textbf{una versicolor predicha como virginica}, justo en la zona de solapamiento de la sección~\ref{sec:eda}.
+
+\subsection{¿Qué aprendió el modelo?}
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lrrrr|r}
+    \toprule
+    & sepal length & sepal width & petal length & petal width & $b$ \\
+    \midrule
+    setosa     & $-0.42$ & $+0.86$ & $-2.31$ & $-1.00$ & $+9.23$ \\
+    versicolor & $+0.41$ & $-0.33$ & $-0.17$ & $-0.79$ & $+2.55$ \\
+    virginica  & $+0.01$ & $-0.52$ & $+2.49$ & $+1.79$ & $-11.78$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Coeficientes aprendidos (\texttt{coef\_}, \texttt{intercept\_}).}
+\end{table}
+Cada fila es la ``receta'' del puntaje de una especie. Los pesos más grandes están en las medidas del \textbf{pétalo}, lo que coincide con la figura~\ref{fig:scatter}:
+\begin{itemize}
+  \item \textbf{Setosa}: pesos negativos en el pétalo $\Rightarrow$ pétalo chico, más probable setosa.
+  \item \textbf{Virginica}: pesos positivos $\Rightarrow$ pétalo grande, más probable virginica.
+  \item \textbf{Versicolor}: pesos chicos, porque está en el medio de las otras dos.
+\end{itemize}
+
+\subsection{Fronteras de decisión (extra)}
+La frontera entre dos especies $i$ y $j$ es donde sus puntajes empatan:
+\[
+  (\mathbf{w}_i - \mathbf{w}_j)\cdot\mathbf{x} + (b_i - b_j) = 0
+\]
+lo cual es un \textbf{hiperplano}. Con 3 especies ``en fila'' (setosa $\to$ versicolor $\to$ virginica) alcanzan 2 planos para separarlas.
+
+Algo que me costó entender: aunque el modelo usa sigmoide/softmax (curvas), la frontera sigue siendo recta. En el caso binario, $\sigma(z) > 0.5 \iff z > 0$ porque la sigmoide es monótona, así que la frontera es exactamente $\mathbf{w}\cdot\mathbf{x} + b = 0$. La curva afecta \textbf{qué tan seguro} está el modelo, no \textbf{dónde} corta.
+
+Para visualizar los planos en 3D entrené un modelo auxiliar con 3 features (sepal length, petal length, petal width), que llega a \textbf{0.956} en test, un poco menos que el modelo completo: el ancho del sépalo aporta, pero poco.
+
+\section{Conclusiones}
+\begin{itemize}
+  \item La regresión logística llega a \textbf{0.978} de accuracy en test (44/45) y \textbf{0.971} en train: generaliza bien.
+  \item El único error (versicolor $\to$ virginica) cae exactamente donde lo anticipaba el análisis de los datos: el único par no separable linealmente.
+  \item \textbf{Limitaciones}: el test es chico (45 flores), así que cada error mueve la accuracy $\approx 2$ puntos. Además, sin fijar \texttt{random\_state} ni usar \texttt{stratify}, otro split daría números algo distintos. Para una estimación más robusta convendría validación cruzada ($k$-fold).
+\end{itemize}
+
+\section*{Referencias}
+\begin{itemize}
+  \item Fisher, R.\,A. (1936). \textit{The use of multiple measurements in taxonomic problems}. Annals of Eugenics, 7(2), 179--188.
+  \item UCI Machine Learning Repository: Iris. \url{https://archive.ics.uci.edu/dataset/53/iris}
+  \item scikit-learn: Logistic Regression. \url{https://scikit-learn.org/stable/modules/linear_model.html\#logistic-regression}
+\end{itemize}
+
+\end{document}
