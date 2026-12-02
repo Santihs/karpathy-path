@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "7cb92c3e87c19069",
+        "id": "99e7ac8cbda29a0b",
         "type": "tabs",
         "children": [
           {
-            "id": "ab8ce814faa2eca6",
+            "id": "c54a21a61dec239c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md",
+                "file": "05-Projects/hubia-ml-2026/clases/04-2026-12-01.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02-2026-11-24"
+              "title": "04-2026-12-01"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -184,34 +186,38 @@
       "bases:Create new base": false
     }
   },
-  "active": "ab8ce814faa2eca6",
+  "active": "c54a21a61dec239c",
   "lastOpenFiles": [
+    "Pasted image 20261201205711.png",
+    "Pasted image 20261201204743.png",
+    "Pasted image 20261201204413.png",
+    "Pasted image 20261201203645.png",
+    "06-Doubts-Resolved/davies-bouldin-index.md",
+    "Pasted image 20261201201624.png",
+    "Pasted image 20261201201231.png",
+    "Pasted image 20261201200638.png",
+    "06-Doubts-Resolved/elbow-yellowbrick-distortion-score.md",
+    "Pasted image 20261201195715.png",
+    "Pasted image 20261201193725.png",
+    "05-Projects/hubia-ml-2026/clases/04-2026-12-01.md.tmp.16852.f4196d9c8d49",
+    "Pasted image 20261201193450.png",
+    "Pasted image 20261201193109.png",
+    "05-Projects/hubia-ml-2026/material/unidad-3/unidad-3.pdf",
+    "05-Projects/hubia-ml-2026/material/unidad-3",
+    "05-Projects/hubia-ml-2026/material/unidad-3.pdf",
+    "05-Projects/hubia-ml-2026/clases/03-2026-11-30.md",
+    "05-Projects/hubia-ml-2026/sed5QhQBB",
+    "05-Projects/hubia-ml-2026/clases/04-2026-12-01.md",
+    "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md",
+    "05-Projects/hubia-ml-2026/clases/03-2026-11-30.md.tmp.27632.883540a8e59f",
     "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.6041116fdf43",
     "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.c2ea88eafc3b",
     "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.2b2a8a7910ec",
     "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.e1489961728f",
-    "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.4d3cd6e68f8e",
-    "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.9cd3cf60d94f",
-    "05-Projects/hubia-ml-2026/tareas/tarea-1/HUBIA103_TAREA1.ipynb",
-    "05-Projects/hubia-ml-2026/tareas/tarea-1/informe.out",
-    "05-Projects/hubia-ml-2026/tareas/tarea-1/informe.aux",
-    "05-Projects/hubia-ml-2026/tareas/tarea-1/informe.log",
-    "05-Projects/hubia-ml-2026/tareas/tarea-1/informe.tex.tmp.14056.3efffb8a6ce2",
     "02-Topics/Logistic-Regression.md",
-    "Pasted image 20261124204838.png",
-    "Pasted image 20261124204734.png",
-    "Pasted image 20261124204647.png",
-    "Pasted image 20261124204037.png",
-    "Pasted image 20261124203916.png",
-    "Pasted image 20261124203252.png",
-    "Pasted image 20261124203048.png",
-    "Pasted image 20261124202827.png",
-    "Pasted image 20261124202526.png",
-    "Pasted image 20261124202524.png",
     "06-Doubts-Resolved/knn-para-que-sirve-y-visualizacion.md",
     "06-Doubts-Resolved/train-test-split.md",
     "05-Projects/hubia-ml-2026/clases/01-2026-11-17.md",
-    "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md",
     "05-Projects/hubia-ml-2026/clases/_template.md",
     "06-Doubts-Resolved/triangular-solve-zero-pivot.md",
     "04-Quiz-Bank/karpathy/2026-07-22-que-es-un-vector-unitario-y-por.md",
@@ -227,10 +233,6 @@
     "04-Quiz-Bank/karpathy/si-u-08-06-y-lo-uso-como.md",
     "04-Quiz-Bank/karpathy/explica-dualidad-en-una-oracion.md",
     "04-Quiz-Bank/karpathy/por-que-en-attention-de-transformers-se-usan.md",
-    "04-Quiz-Bank/karpathy/dado-v-2-0-y-w-1-1.md",
-    "04-Quiz-Bank/karpathy/que-significa-geometricamente-que-vw-0.md",
-    "04-Quiz-Bank/karpathy/que-tipo-de-resultado-produce-el-producto-punto.md",
-    "04-Quiz-Bank/karpathy/what-does-mean-intuitively.md",
-    "04-Quiz-Bank/karpathy/if-is-a-neural-network-weight-matrix-with.md"
+    "04-Quiz-Bank/karpathy/dado-v-2-0-y-w-1-1.md"
   ]
 }
