@@ -1,0 +1,195 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+
+\lstset{basicstyle=\ttfamily\small,backgroundcolor=\color{gray!8},frame=single,
+  rulecolor=\color{gray!40},keywordstyle=\color{blue!60!black},language=Python,
+  columns=fullflexible,showstringspaces=false}
+
+\title{Modelos supervisados sobre Breast Cancer\\[2pt]\large HubIA ML 2026 · Tarea 2}
+\author{Santiago Huanacu Sanchez}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Introducción}
+El objetivo es clasificar tumores de mama como \textbf{malignos} o \textbf{benignos} a partir de 30 medidas calculadas sobre imágenes de una biopsia (radio, textura, perímetro, área, concavidad, etc.). Comparo cuatro modelos supervisados: \textbf{regresión logística} (baseline), \textbf{árbol de decisión}, \textbf{Random Forest} y \textbf{Gradient Boosting}, evaluando exactitud, precisión, recall y F1 sobre el set de test.
+
+\section{Datos}
+Usé \texttt{load\_breast\_cancer()} de scikit-learn (Wisconsin Diagnostic Breast Cancer): 569 pacientes y 30 features numéricas continuas.
+\begin{itemize}
+  \item Etiquetas: \texttt{0 = malignant} (212 casos) y \texttt{1 = benign} (357 casos). Las clases \textbf{no están balanceadas} (37\% / 63\%).
+  \item Las features tienen escalas muy distintas: de $\sim 10^{-3}$ (\textit{fractal dimension error}) a $\sim 10^{3}$ (\textit{area}), seis órdenes de magnitud (figura~\ref{fig:scaling}).
+\end{itemize}
+
+\subsection{¿Qué clase es la ``positiva''?}
+Precisión y recall se calculan respecto de una clase. Por defecto scikit-learn usa \texttt{pos\_label=1}, que acá es \textit{benigno}. Pero el error que importa clínicamente es otro:
+\begin{itemize}
+  \item \textbf{Falso negativo (FN)}: tumor maligno predicho como benigno $\Rightarrow$ paciente con cáncer sin tratamiento. \textbf{Grave}.
+  \item \textbf{Falso positivo (FP)}: benigno predicho como maligno $\Rightarrow$ falsa alarma y estudios extra. Molesto, no grave.
+\end{itemize}
+Por eso tomé \textbf{maligno como clase positiva} (\texttt{pos\_label=0}) y la métrica prioritaria es el \textbf{recall} de maligno, $\text{TP}/(\text{TP}+\text{FN})$.
+
+\section{Metodología}
+
+\subsection{Separación train/test}
+\begin{lstlisting}
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.3, shuffle=True, random_state=42, stratify=y)
+\end{lstlisting}
+\begin{itemize}
+  \item 70\% train (398) / 30\% test (171: 64 malignos, 107 benignos).
+  \item \texttt{stratify=y} mantiene la proporción 37/63 en ambos sets; importa porque las clases están desbalanceadas.
+  \item \texttt{random\_state=42} hace el split reproducible. Todos los modelos usan además \texttt{random\_state=42}.
+\end{itemize}
+
+\subsection{Evaluación}
+Para que los cuatro modelos se evalúen exactamente igual, escribí una función que entrena con train, predice test y calcula las cuatro métricas con \texttt{pos\_label=0}:
+\begin{lstlisting}
+def evaluate(name, model, pos_label=0):
+    model.fit(X_train, y_train)
+    y_pred = model.predict(X_test)
+    results[name] = {
+        "accuracy":  accuracy_score(y_test, y_pred),
+        "precision": precision_score(y_test, y_pred, pos_label=pos_label),
+        "recall":    recall_score(y_test, y_pred, pos_label=pos_label),
+        "f1":        f1_score(y_test, y_pred, pos_label=pos_label),
+    }
+\end{lstlisting}
+Nota: al principio usé \texttt{average='micro'} (copiado de un ejercicio multiclase). En un problema binario de etiqueta única eso hace que precisión = recall = F1 = accuracy, y se pierde la diferencia entre FN y FP. Lo correcto es el modo por defecto \texttt{average='binary'} con el \texttt{pos\_label} elegido.
+
+\subsection{Modelos}
+\begin{itemize}
+  \item \textbf{Regresión logística (baseline)}: frontera lineal, $\sigma(\mathbf{w}\cdot\mathbf{x}+b)$. Con los datos crudos el optimizador (\texttt{lbfgs}) no convergía (\texttt{ConvergenceWarning}) por la diferencia de escalas, así que la entrené dentro de un \texttt{Pipeline} con \texttt{StandardScaler}. El pipeline ajusta media y desviación \textbf{solo con train} y aplica esa misma transformación al test, evitando \textit{data leakage}.
+  \item \textbf{Árbol de decisión}: preguntas \texttt{feature <= umbral} en cadena; criterio Gini (default de scikit-learn).
+  \item \textbf{Random Forest}: 100 árboles entrenados en paralelo sobre muestras bootstrap y subconjuntos aleatorios de features; promedia sus predicciones (reduce varianza).
+  \item \textbf{Gradient Boosting}: 100 árboles chicos (profundidad 3) en secuencia; cada uno se ajusta al error residual de los anteriores y se suma con \texttt{learning\_rate=0.1} (reduce sesgo).
+\end{itemize}
+Los modelos basados en árboles \textbf{no} se escalaron: sus cortes por umbral sólo dependen del orden de los valores (lo verifico en la sección~\ref{sec:scaling}).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figs/escalado-boxplot.pdf}
+  \caption{Distribución de cada feature en train antes (escala log) y después de \texttt{StandardScaler}. Después, todas quedan centradas en 0 con desviación 1; la asimetría y los outliers se mantienen.}
+  \label{fig:scaling}
+\end{figure}
+
+\section{Resultados}
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lcccc|cc}
+    \toprule
+    Modelo & Accuracy & Precisión & Recall & F1 & FN & FP \\
+    \midrule
+    Regresión logística (baseline) & \textbf{0.9883} & \textbf{0.9844} & \textbf{0.9844} & \textbf{0.9844} & \textbf{1} & \textbf{1} \\
+    Árbol de decisión              & 0.9181 & 0.8906 & 0.8906 & 0.8906 & 7 & 7 \\
+    Random Forest                  & 0.9357 & 0.9206 & 0.9062 & 0.9134 & 6 & 5 \\
+    Gradient Boosting              & 0.9474 & 0.9508 & 0.9062 & 0.9280 & 6 & 3 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Métricas sobre el set de test (171 pacientes), con \textbf{maligno como clase positiva}.}
+  \label{tab:results}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figs/matrices-confusion.pdf}
+  \caption{Matrices de confusión en test (filas: real, columnas: predicho). La celda superior derecha son los FN.}
+  \label{fig:cm}
+\end{figure}
+
+\subsection{Lectura por modelo}
+\begin{itemize}
+  \item \textbf{Árbol de decisión}: accuracy 1.000 en train contra 0.918 en test. El árbol creció hasta dejar cada hoja pura y \textbf{memorizó} el entrenamiento (overfitting); es el peor de los cuatro.
+  \item \textbf{Random Forest}: mejora al árbol (FP de 7 a 5, FN de 7 a 6). Promediar 100 árboles distintos cancela parte de sus errores individuales.
+  \item \textbf{Gradient Boosting}: el mejor de los modelos de árboles (accuracy 0.947, 3 FP), pero con los mismos 6 FN que Random Forest.
+  \item \textbf{Regresión logística}: la mejor en las cuatro métricas, con un solo FN y un solo FP.
+\end{itemize}
+
+\subsection{¿Qué aprendió la regresión logística?}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figs/logreg-overview.pdf}
+  \caption{Izquierda: coeficientes sobre features escaladas (rojo empuja a maligno, azul a benigno). Derecha: probabilidad de maligno asignada a cada paciente de test.}
+  \label{fig:logreg}
+\end{figure}
+\begin{itemize}
+  \item Las features de tamaño y textura (\textit{radius}, \textit{perimeter}, \textit{texture}, \textit{concave points}) empujan hacia maligno, lo que es consistente con la intuición médica. Algunos signos individuales parecen contraintuitivos (ej.\ \textit{mean compactness} hacia benigno): muchas features están fuertemente correlacionadas (radio, perímetro y área miden casi lo mismo, y la compacidad se calcula a partir de ellas), así que el modelo reparte el peso entre ellas y los signos aislados no deben leerse como causa.
+  \item El histograma muestra una separación muy limpia: casi todos los pacientes reciben probabilidades cercanas a 0 o a 1 y casi ninguno cerca de 0.5. Los datos son \textbf{aproximadamente linealmente separables}.
+  \item El único FN tiene $P(\text{maligno}) \approx 0.15$: el modelo se equivocó \textbf{con confianza}, no por estar en el límite. Bajar el umbral un poco no lo rescataría.
+\end{itemize}
+
+\subsection{Errores compartidos}
+Comparando los FN de cada modelo: el único FN de la regresión logística (paciente 13 del test) también es fallado por Gradient Boosting. Los otros 5 FN de Gradient Boosting sí los detecta la regresión logística. El paciente 13 parece un caso atípico, un tumor maligno con características de benigno, mientras que el resto son errores propios de cómo los árboles aproximan la frontera.
+
+\section{Efecto del escalado (experimento extra)}\label{sec:scaling}
+Para verificar que la comparación es justa, repetí la evaluación invirtiendo el escalado: regresión logística \textbf{sin} escalar y los modelos de árboles \textbf{con} \texttt{StandardScaler}.
+\begin{lstlisting}
+evaluate("LogReg (no scaling)", LogisticRegression(max_iter=10000))
+evaluate("Decision Tree (scaled)",
+         make_pipeline(StandardScaler(), DecisionTreeClassifier(random_state=42)))
+evaluate("Random Forest (scaled)",
+         make_pipeline(StandardScaler(), RandomForestClassifier(random_state=42)))
+evaluate("Gradient Boost (scaled)",
+         make_pipeline(StandardScaler(), GradientBoostingClassifier(random_state=42)))
+\end{lstlisting}
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lcc|c}
+    \toprule
+    Modelo & Sin escalar & Con escalado & ¿Mismas predicciones? \\
+    \midrule
+    Regresión logística & 0.9474 (7 FN, 2 FP) & \textbf{0.9883} (1 FN, 1 FP) & no (difieren 7 pacientes) \\
+    Árbol de decisión   & 0.9181 & 0.9181 & sí, idénticas \\
+    Random Forest       & 0.9357 & 0.9357 & sí, idénticas \\
+    Gradient Boosting   & 0.9415$^{*}$ & 0.9415$^{*}$ & sí, idénticas \\
+    \bottomrule
+  \end{tabular}
+  \caption{Accuracy en test con y sin \texttt{StandardScaler}. $^{*}$Este experimento se corrió en un entorno local con scikit-learn 1.9.1, donde Gradient Boosting da 0.9415 en ambos casos; en Colab (tabla~\ref{tab:results}) el mismo modelo da 0.9474. La diferencia viene de la versión de la librería, no del escalado.}
+  \label{tab:scaling}
+\end{table}
+
+\begin{itemize}
+  \item \textbf{Árboles}: las predicciones son idénticas paciente por paciente. Escalar es una transformación monótona por columna: conserva el orden, así que los cortes \texttt{feature <= umbral} separan exactamente las mismas filas (solo cambia el valor numérico del umbral).
+  \item \textbf{Regresión logística}: sin escalar baja a 0.947 y pasa de 1 a 7 FN, al nivel de los árboles. Con features en escalas tan distintas, la regularización L2 por defecto (\texttt{C=1}) penaliza igual pesos que necesitan magnitudes muy diferentes, y el optimizador necesita muchas más iteraciones.
+  \item Conclusión: la ventaja de la regresión logística viene de la \textbf{combinación} de una frontera lineal (adecuada para estos datos) con un preprocesamiento correcto. Cada modelo recibió el preprocesamiento que necesita, así que la comparación de la tabla~\ref{tab:results} es justa.
+\end{itemize}
+
+\section{Discusión}
+El resultado más interesante es que el \textbf{baseline más simple ganó}. No significa que los árboles sean peores en general:
+\begin{itemize}
+  \item Este dataset es chico (569 filas), con features numéricas continuas y una frontera aproximadamente lineal (figura~\ref{fig:logreg}). Una línea recta tiene la forma correcta; los árboles la aproximan con cortes paralelos a los ejes (``escalones'').
+  \item Los modelos de árboles rinden mejor con relaciones no lineales, interacciones entre features (tipo XOR), datos categóricos o con outliers, y datasets tabulares grandes.
+  \item Ese es justamente el valor del baseline: sin él, un 0.947 de Gradient Boosting parece muy bueno, pero un modelo lineal hace 6 veces menos falsos negativos.
+\end{itemize}
+
+\section{Conclusiones}
+\begin{itemize}
+  \item Para este problema elegiría la \textbf{regresión logística con escalado}: recall de maligno 0.984 (63 de 64 cánceres detectados), contra 0.891–0.906 de los modelos de árboles.
+  \item Random Forest y Gradient Boosting mejoran al árbol individual (que sobreajusta), pero no alcanzan al baseline lineal.
+  \item El escalado no afecta a los modelos de árboles y es esencial para la regresión logística.
+  \item \textbf{Limitaciones}: un único split de 171 pacientes de test, donde cada error mueve el recall de maligno $\approx 1.6$ puntos; sería más robusto usar validación cruzada estratificada. No se ajustaron hiperparámetros (\texttt{max\_depth}, \texttt{n\_estimators}, \texttt{C}). Además, aun con \texttt{random\_state} fijo, versiones distintas de scikit-learn pueden dar resultados ligeramente diferentes en Gradient Boosting.
+\end{itemize}
+
+\section*{Referencias}
+\begin{itemize}
+  \item Street, W.\,N., Wolberg, W.\,H., Mangasarian, O.\,L. (1993). Nuclear feature extraction for breast tumor diagnosis. \textit{IS\&T/SPIE Biomedical Image Processing and Biomedical Visualization}, 1905, 861--870.
+  \item UCI Machine Learning Repository: Breast Cancer Wisconsin (Diagnostic). \url{https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic}
+  \item scikit-learn: Ensemble methods. \url{https://scikit-learn.org/stable/modules/ensemble.html}
+  \item scikit-learn: Common pitfalls, data leakage. \url{https://scikit-learn.org/stable/common_pitfalls.html}
+\end{itemize}
+
+\end{document}

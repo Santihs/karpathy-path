@@ -5595,7 +5595,28 @@
       "sources": [],
       "prerequisites": [],
       "evidence": [],
-      "doubts": [],
+      "doubts": [
+        {
+          "question": "Si LogReg ganó en todo (breast cancer), ¿en qué rinden mejor los árboles?",
+          "raised_at": "2026-12-06",
+          "status": "resolved",
+          "resolved_at": "2026-12-06",
+          "resolution_ref": "06-Doubts-Resolved/arboles-vs-logreg-cuando-gana-cada-uno.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        },
+        {
+          "question": "¿El árbol de sklearn se arma con entropía o con Gini?",
+          "raised_at": "2026-12-05",
+          "status": "resolved",
+          "resolved_at": "2026-12-05",
+          "resolution_ref": "06-Doubts-Resolved/gini-vs-entropia-arbol.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        }
+      ],
       "card_refs": [],
       "notes_ref": "02-Topics/Decision-Trees-Ensembles.md",
       "card_policy": "undecided",
@@ -5628,6 +5649,16 @@
           "status": "resolved",
           "resolved_at": "2026-11-30",
           "resolution_ref": "06-Doubts-Resolved/adaboost-vs-random-forest.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        },
+        {
+          "question": "Gradient Boosting: ¿es un árbol igual? ¿qué hace?",
+          "raised_at": "2026-12-06",
+          "status": "resolved",
+          "resolved_at": "2026-12-06",
+          "resolution_ref": "06-Doubts-Resolved/gradient-boosting-como-funciona.md",
           "resolved_by": null,
           "capture_id": null,
           "operation_id": null
@@ -5702,6 +5733,16 @@
           "status": "resolved",
           "resolved_at": "2026-11-24",
           "resolution_ref": "06-Doubts-Resolved/train-test-split.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        },
+        {
+          "question": "¿Escalar todo? ¿Antes o después del train/test split?",
+          "raised_at": "2026-12-05",
+          "status": "resolved",
+          "resolved_at": "2026-12-05",
+          "resolution_ref": "06-Doubts-Resolved/escalado-antes-o-despues-split.md",
           "resolved_by": null,
           "capture_id": null,
           "operation_id": null

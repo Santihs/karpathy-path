@@ -13,6 +13,7 @@ Contexto: HubIA ML 2026 · clases 02–03 (`05-Projects/hubia-ml-2026/clases/`),
 ## Train/test split
 - Entrenar con train, medir con test: el test simula datos nunca vistos. Medir en train sobreestima (árbol en train = 1.0 en clase 03).
 - `random_state` → reproducible; `stratify=y` → misma proporción de clases en ambos lados.
+- Escalado (StandardScaler) **después** del split: fit solo con train, transform en ambos; si no, data leakage. Usar `Pipeline`.
 
 ## Matriz de confusión
 - sklearn: **filas = real, columnas = predicha**. La slide de clase 03 la tiene traspuesta: revisar ejes siempre.
@@ -32,6 +33,7 @@ Contexto: HubIA ML 2026 · clases 02–03 (`05-Projects/hubia-ml-2026/clases/`),
 ## Doubts Resolved
 - [[06-Doubts-Resolved/train-test-split]]
 - [[06-Doubts-Resolved/metricas-clasificacion-y-matriz-de-confusion]]
+- [[06-Doubts-Resolved/escalado-antes-o-despues-split]]
 
 ## Ver también
 - [[Logistic-Regression]] · [[Decision-Trees-Ensembles]]
