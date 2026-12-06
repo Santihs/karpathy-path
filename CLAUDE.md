@@ -116,7 +116,7 @@ No `srs:` comment — once synced, **Anki owns scheduling** entirely in its own 
 
 ## 5b. External Course: HubIA ML 2026
 
-- Hub: `05-Projects/hubia-ml-2026/README.md`. One note per class in `clases/NN-YYYY-MM-DD.md` from `clases/_template.md`.
+- Hub: `05-Projects/hubia-ml-2026/README.md` — source of truth for where notes live, per-class close-out flow, and maintenance pendings. Follow it.
 - Use quiron callouts (`[!concepto]`, `[!duda]`, `[!aplicado]`) inline; concepts land in `02-Topics/`, cards in `04-Quiz-Bank/karpathy/` with `Ref:` to the class note or topic.
 - Course work counts as study time (log hours in progress.json); it supplements, never replaces, the roadmap phases.
 
