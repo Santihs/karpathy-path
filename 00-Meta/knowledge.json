@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "concepts": [
     {
       "slug": "coding-the-matrix-basis--1-coordinate-systems-5-1",
@@ -92,7 +92,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-17",
           "resolution_ref": "06-Doubts-Resolved/compresion-basis-jpeg-pruning-ml.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -263,7 +265,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-18",
           "resolution_ref": "06-Doubts-Resolved/klein-example-5-3-2-span-errata.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -1330,7 +1334,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-03",
           "resolution_ref": "06-Doubts-Resolved/backward-substitution-pytorch.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         },
         {
           "question": "Pivote cero en backward substitution — visual + dónde entra el dot-product",
@@ -1338,7 +1344,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-03",
           "resolution_ref": "06-Doubts-Resolved/triangular-solve-zero-pivot.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -1904,7 +1912,9 @@
           "status": "resolved",
           "resolved_at": "2026-08-10",
           "resolution_ref": "06-Doubts-Resolved/ortogonalidad-por-que-se-define-asi.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [
@@ -2092,7 +2102,9 @@
           "status": "resolved",
           "resolved_at": "2026-08-07",
           "resolution_ref": "06-Doubts-Resolved/linear-classifier-perceptron-pytorch.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -2182,7 +2194,9 @@
           "status": "resolved",
           "resolved_at": "2026-08-08",
           "resolution_ref": "06-Doubts-Resolved/gradient-descent-history-origin.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -2857,7 +2871,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-17",
           "resolution_ref": "06-Doubts-Resolved/span-de-vectores.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -3172,7 +3188,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-03",
           "resolution_ref": "06-Doubts-Resolved/vec-vs-gf2-field-separation.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -3948,7 +3966,9 @@
           "status": "resolved",
           "resolved_at": "2026-06-30",
           "resolution_ref": "06-Doubts-Resolved/determinante-vs-cross-product-mnemonic.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [
@@ -4087,7 +4107,9 @@
           "status": "resolved",
           "resolved_at": "2026-06-30",
           "resolution_ref": "06-Doubts-Resolved/dot-product-duality-explained.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         },
         {
           "question": "Cómo funciona duality (ch9) en ML real",
@@ -4095,7 +4117,9 @@
           "status": "resolved",
           "resolved_at": "2026-06-30",
           "resolution_ref": "06-Doubts-Resolved/duality-in-neural-networks.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         },
         {
           "question": "Reflejar un vector = 2×proyección - vector original",
@@ -4103,7 +4127,9 @@
           "status": "resolved",
           "resolved_at": "2026-08-07",
           "resolution_ref": "06-Doubts-Resolved/reflexion-vectorial-via-proyeccion.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         },
         {
           "question": "Vector unitario y no-unitario — normalización",
@@ -4111,7 +4137,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-22",
           "resolution_ref": "06-Doubts-Resolved/vector-unitario-normalizacion.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [
@@ -4206,7 +4234,9 @@
           "status": "resolved",
           "resolved_at": "2026-06-30",
           "resolution_ref": "06-Doubts-Resolved/cross-product-real-world-ml-uses.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [
@@ -4253,7 +4283,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-22",
           "resolution_ref": "06-Doubts-Resolved/cross-product-derivacion-vs-interpretacion.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [
@@ -4324,7 +4356,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-28",
           "resolution_ref": "06-Doubts-Resolved/cramers-rule-shear-not-rotation.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -4346,7 +4380,9 @@
           "status": "resolved",
           "resolved_at": "2026-07-28",
           "resolution_ref": "06-Doubts-Resolved/change-of-basis-a-inverse-m-a.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -4394,7 +4430,9 @@
           "status": "resolved",
           "resolved_at": "2026-08-05",
           "resolution_ref": "06-Doubts-Resolved/eigen-lambda-i-trick.md",
-          "resolved_by": null
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
         }
       ],
       "card_refs": [],
@@ -5375,6 +5413,353 @@
       "card_refs": [],
       "notes_ref": "02-Topics/Probability-Fundamentals.md",
       "card_policy": "needed",
+      "declined_reason": null
+    },
+    {
+      "slug": "logistic-regression--pipeline-igual-para-cualquier-clasificador-sklearn",
+      "title": "Pipeline (igual para cualquier clasificador sklearn)",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Logistic-Regression.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "logistic-regression--clasificacion-regresion-metricas",
+      "title": "Clasificación ≠ regresión: métricas",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Logistic-Regression.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "logistic-regression--que-aprende-el-modelo",
+      "title": "Qué aprende el modelo",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Logistic-Regression.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "logistic-regression--frontera-de-decision-plano-no-s",
+      "title": "Frontera de decisión: plano, no S",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Logistic-Regression.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "logistic-regression--multiclase-de-donde-salen-los-planos",
+      "title": "Multiclase: de dónde salen los planos",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Logistic-Regression.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "logistic-regression--visualizacion",
+      "title": "Visualización",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Logistic-Regression.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "logistic-regression--resultado-tarea-1",
+      "title": "Resultado tarea 1",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Logistic-Regression.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "probability-fundamentals--repaso-2026-09-09-recuperacion-de-probabilidad",
+      "title": "Repaso 2026-09-09 — recuperación de probabilidad",
+      "unit": "phase-0",
+      "sources": [
+        {
+          "kind": "book",
+          "ref": "00-Meta/resources/Philip N. Klein-Coding the Matrix_ Linear Algebra through Computer Science Applications-Newtonian Press (2013).pdf"
+        },
+        {
+          "kind": "book",
+          "ref": "mml-book.pdf (Deisenroth/Faisal/Ong) — https://mml-book.github.io/book/mml-book.pdf"
+        }
+      ],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Probability-Fundamentals.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "clustering-kmeans--k-means",
+      "title": "K-Means",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Clustering-KMeans.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "clustering-kmeans--elegir-k",
+      "title": "Elegir K",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [
+        {
+          "question": "Que es el Davies-Bouldin index y como se calcula",
+          "raised_at": "2026-12-01",
+          "status": "resolved",
+          "resolved_at": "2026-12-01",
+          "resolution_ref": "06-Doubts-Resolved/davies-bouldin-index.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        },
+        {
+          "question": "Que significa el grafico de KElbowVisualizer (distortion score, elbow at k=3, fit time)",
+          "raised_at": "2026-12-01",
+          "status": "resolved",
+          "resolved_at": "2026-12-01",
+          "resolution_ref": "06-Doubts-Resolved/elbow-yellowbrick-distortion-score.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        }
+      ],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Clustering-KMeans.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "clustering-kmeans--dbscan",
+      "title": "DBSCAN",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Clustering-KMeans.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "decision-trees-ensembles--arbol-de-decision",
+      "title": "Árbol de decisión",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Decision-Trees-Ensembles.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "decision-trees-ensembles--random-forest-bagging",
+      "title": "Random Forest (bagging)",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Decision-Trees-Ensembles.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "decision-trees-ensembles--boosting-adaboost-gradient-boosting",
+      "title": "Boosting (AdaBoost, Gradient Boosting)",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [
+        {
+          "question": "AdaBoost: ¿qué es y en qué se diferencia de Random Forest?",
+          "raised_at": "2026-11-30",
+          "status": "resolved",
+          "resolved_at": "2026-11-30",
+          "resolution_ref": "06-Doubts-Resolved/adaboost-vs-random-forest.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        }
+      ],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Decision-Trees-Ensembles.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "decision-trees-ensembles--gridsearchcv",
+      "title": "GridSearchCV",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/Decision-Trees-Ensembles.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "knn--idea",
+      "title": "Idea",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [
+        {
+          "question": "KNN: ¿para qué sirve y cómo visualizar cómo clasifica?",
+          "raised_at": "2026-11-24",
+          "status": "resolved",
+          "resolved_at": "2026-11-24",
+          "resolution_ref": "06-Doubts-Resolved/knn-para-que-sirve-y-visualizacion.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        }
+      ],
+      "card_refs": [],
+      "notes_ref": "02-Topics/KNN.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "knn--distancia-euclidiana",
+      "title": "Distancia euclidiana",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/KNN.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "ml-classification-metrics--train-test-split",
+      "title": "Train/test split",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [
+        {
+          "question": "¿Por qué dividir los datos en entrenamiento y prueba?",
+          "raised_at": "2026-11-24",
+          "status": "resolved",
+          "resolved_at": "2026-11-24",
+          "resolution_ref": "06-Doubts-Resolved/train-test-split.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        }
+      ],
+      "card_refs": [],
+      "notes_ref": "02-Topics/ML-Classification-Metrics.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "ml-classification-metrics--matriz-de-confusion",
+      "title": "Matriz de confusión",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [
+        {
+          "question": "Ejemplo TP/FP/FN/TN, matriz de confusión y para qué sirve",
+          "raised_at": "2026-11-30",
+          "status": "resolved",
+          "resolved_at": "2026-11-30",
+          "resolution_ref": "06-Doubts-Resolved/metricas-clasificacion-y-matriz-de-confusion.md",
+          "resolved_by": null,
+          "capture_id": null,
+          "operation_id": null
+        }
+      ],
+      "card_refs": [],
+      "notes_ref": "02-Topics/ML-Classification-Metrics.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "ml-classification-metrics--accuracy-precision-recall-f1-binario",
+      "title": "Accuracy, precision, recall, F1 (binario)",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/ML-Classification-Metrics.md",
+      "card_policy": "undecided",
+      "declined_reason": null
+    },
+    {
+      "slug": "ml-classification-metrics--metricas-de-regresion-referencia",
+      "title": "Métricas de regresión (referencia)",
+      "unit": "phase-1",
+      "sources": [],
+      "prerequisites": [],
+      "evidence": [],
+      "doubts": [],
+      "card_refs": [],
+      "notes_ref": "02-Topics/ML-Classification-Metrics.md",
+      "card_policy": "undecided",
       "declined_reason": null
     }
   ]

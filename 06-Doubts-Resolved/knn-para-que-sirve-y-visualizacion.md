@@ -36,3 +36,5 @@ Con más de 2 features no hay plano que colorear: se usa `confusion_matrix(y_tes
 ## Fuentes
 - [scikit-learn — Nearest Neighbors Classification (ejemplo)](https://scikit-learn.org/stable/auto_examples/neighbors/plot_classification.html)
 - [scikit-learn — mismo ejemplo, versión dev](https://scikit-learn.org/dev/auto_examples/neighbors/plot_classification.html)
+
+Ref: `02-Topics/KNN.md — Idea`

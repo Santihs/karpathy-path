@@ -60,3 +60,5 @@ Micro-average suma TP, FP y FN de **todas** las clases antes de dividir. En clas
 - scikit-learn confusion_matrix: https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html
 - Slides de la clase (ejemplo y matriz).
 - Punto 5: razonamiento propio a partir de la definición de micro-average; no verificado contra la doc en esta sesión.
+
+Ref: `02-Topics/ML-Classification-Metrics.md — Matriz de confusión`

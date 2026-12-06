@@ -24,3 +24,5 @@ sources: [https://www.scikit-yb.org/en/latest/api/cluster/elbow.html, https://ww
 
 - [Elbow Method — Yellowbrick docs](https://www.scikit-yb.org/en/latest/api/cluster/elbow.html)
 - [Changelog — Yellowbrick docs](https://www.scikit-yb.org/en/latest/changelog.html)
+
+Ref: `02-Topics/Clustering-KMeans.md — Elegir K`

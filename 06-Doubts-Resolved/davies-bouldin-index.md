@@ -31,3 +31,5 @@ Mide que tan separados y compactos son los clusters. **Menor es mejor** (minimo 
 - Davies-Bouldin es un cociente dispersion interna / distancia entre centroides (un "error"): mejor = valor MAS BAJO -> se busca el valle.
 - En el dataset de la clase los 3 coinciden en K=3 (silhouette 0.85, calinski ~20500, DB ~0.2) porque hay 3 grupos reales. K=2 junta grupos; K>3 parte grupos reales y los clusters quedan pegados.
 - Regla: pico para silhouette/calinski, valle para davies-bouldin. Coincidir con el elbow (K=3) refuerza la eleccion.
+
+Ref: `02-Topics/Clustering-KMeans.md — Elegir K`

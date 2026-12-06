@@ -24,3 +24,5 @@ El objetivo de un modelo es **generalizar**: rendir bien en datos que no vio. Si
 ## Fuentes
 - [scikit-learn — Cross-validation: evaluating estimator performance](https://scikit-learn.org/stable/modules/cross_validation.html)
 - [scikit-learn — Getting Started](https://scikit-learn.org/stable/getting_started.html)
+
+Ref: `02-Topics/ML-Classification-Metrics.md — Train/test split`

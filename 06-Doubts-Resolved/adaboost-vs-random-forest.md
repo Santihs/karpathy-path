@@ -38,3 +38,5 @@ Detección de rostros (Viola-Jones): muchísimos clasificadores débiles (patron
 - scikit-learn, Ensemble methods: https://scikit-learn.org/stable/modules/ensemble.html (averaging reduce varianza; boosting construye secuencialmente y reduce sesgo)
 - scikit-learn, AdaBoostClassifier: https://scikit-learn.org/1.5/modules/generated/sklearn.ensemble.AdaBoostClassifier.html (pesos de muestra, tocón por defecto)
 - Fórmula de alfa: de la slide de la clase; no verificada contra el paper original (Freund & Schapire) en esta sesión.
+
+Ref: `02-Topics/Decision-Trees-Ensembles.md — Boosting (AdaBoost, Gradient Boosting)`
