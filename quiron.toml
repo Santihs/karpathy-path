@@ -1,0 +1,11 @@
+# Quiron vault config. Managed keys: [vault].standard_version.
+[vault]
+name = "karpathy-path"
+kind = "curriculum"   # curriculum | course | interview | project
+standard_version = 4
+
+[status]
+aliases = {}
+
+[commands]
+enabled = ["quiz-me", "talk", "drill", "explain"]

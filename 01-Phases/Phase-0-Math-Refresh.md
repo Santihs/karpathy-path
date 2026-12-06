@@ -1,6 +1,6 @@
 ---
 tags: [phase-0, math, foundations]
-status: in_progress
+status: active
 ---
 
 # Phase 0 — Math & ML Refresher

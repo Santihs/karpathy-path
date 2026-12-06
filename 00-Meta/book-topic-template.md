@@ -1,6 +1,6 @@
 ---
 tags: [phase-N, topic-tag, source-book-slug]
-status: seed | learning | solid
+status: seed  # seed | learning | solid
 first_learned: YYYY-MM-DD
 last_reviewed: YYYY-MM-DD
 confidence: N/5

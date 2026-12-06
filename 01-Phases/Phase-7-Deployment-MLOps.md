@@ -1,6 +1,6 @@
 ---
 tags: [phase-7, deployment, mlops, serving]
-status: not_started
+status: planned
 ---
 
 # Phase 7 — Deployment & MLOps for AI Systems

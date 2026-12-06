@@ -1,6 +1,6 @@
 ---
 tags: [phase-2, transformers, attention, gpt, tokenization]
-status: not_started
+status: planned
 ---
 
 # Phase 2 — Build a GPT from Scratch

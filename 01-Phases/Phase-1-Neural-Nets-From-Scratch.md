@@ -1,6 +1,6 @@
 ---
 tags: [phase-1, neural-nets, backprop, autograd]
-status: not_started
+status: planned
 ---
 
 # Phase 1 — Neural Networks from Scratch

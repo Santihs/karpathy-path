@@ -1,6 +1,6 @@
 ---
 tags: [phase-5, huggingface, vllm, evaluation, practitioner]
-status: not_started
+status: planned
 ---
 
 # Phase 5 — Modern Practitioner Stack

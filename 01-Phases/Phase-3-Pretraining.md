@@ -1,6 +1,6 @@
 ---
 tags: [phase-3, pretraining, scaling, data-pipeline]
-status: not_started
+status: planned
 ---
 
 # Phase 3 — Pretraining at Small Scale

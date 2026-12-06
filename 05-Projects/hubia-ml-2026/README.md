@@ -1,6 +1,6 @@
 ---
 tags: [phase-0, phase-1, course, hubia-ml-2026]
-status: in_progress
+status: active
 started: 2026-11-17
 finished: null
 ---

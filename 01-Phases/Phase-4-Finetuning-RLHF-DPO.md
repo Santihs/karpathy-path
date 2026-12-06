@@ -1,6 +1,6 @@
 ---
 tags: [phase-4, finetuning, rlhf, dpo, reasoning, alignment]
-status: not_started
+status: planned
 ---
 
 # Phase 4 — Finetuning, Instruction-Tuning, RLHF/DPO, Reasoning

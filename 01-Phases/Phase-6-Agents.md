@@ -1,6 +1,6 @@
 ---
 tags: [phase-6, agents, tool-use, orchestration]
-status: not_started
+status: planned
 ---
 
 # Phase 6 — Agents & Applied AI Workflows

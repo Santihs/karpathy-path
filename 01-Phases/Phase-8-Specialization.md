@@ -1,6 +1,6 @@
 ---
 tags: [phase-8, specialization, career]
-status: not_started
+status: planned
 ---
 
 # Phase 8 — Specialization
