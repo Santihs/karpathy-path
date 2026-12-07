@@ -1,5 +1,6 @@
 # Quiron vault config. Managed keys: [vault].standard_version.
 [vault]
+quiron_version = "0.3.0"
 name = "karpathy-path"
 kind = "curriculum"   # curriculum | course | interview | project
 standard_version = 4
@@ -9,3 +10,13 @@ aliases = {}
 
 [commands]
 enabled = ["quiz-me", "talk", "drill", "explain"]
+
+[templates]
+subject_expertise = "Harvard-caliber ML/AI, software engineering, and learning-science expert."
+deck_path = "04-Quiz-Bank/karpathy/*.md"
+topic_notes_path = "02-Topics/*.md"
+resync_command = "not applicable — native recall, no external deck"
+domain_framing = "or a \"why this matters for AI/ML\" link that doesn't hold up"
+voice_lang = "en"
+vault_kind = "curriculum"
+

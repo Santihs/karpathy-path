@@ -1,6 +1,6 @@
 ---
 name: quiron-cards-audit
-description: Run quiron's card-quality audit (layers 1 and 2 — static checks plus the Anki lapses cross-signal), dispatch quiz-reviewer only on the cards it flags, apply the fixes, and persist the reviewer's verdicts back into knowledge.json. Trigger on "/quiron-cards-audit", "audit the cards", "audita las tarjetas", "check card quality", or when quiron today reports suspect cards.
+description: Run quiron's card-quality audit (layers 1 and 2 — static checks plus the recall-lapses cross-signal from reviews.jsonl), dispatch quiz-reviewer only on the cards it flags, apply the fixes, and persist the reviewer's verdicts back into knowledge.json. Trigger on "/quiron-cards-audit", "audit the cards", "audita las tarjetas", "check card quality", or when quiron today reports suspect cards.
 ---
 
 # quiron-cards-audit
@@ -9,12 +9,12 @@ description: Run quiron's card-quality audit (layers 1 and 2 — static checks p
 and never writes to `knowledge.json`. It only decides which cards deserve a
 `quiz-reviewer` pass and why. The actual judgment still comes from that
 reviewer. This skill is the workflow around that split. See
-`C:\SANTIAGO\quiron\DECISIONS.md` if you want the reasoning.
+quiron's `DECISIONS.md` (https://github.com/Santihs/quiron/blob/main/DECISIONS.md) if you want the reasoning.
 
 ## Step 1 - Run The Audit
 
 ```bash
-uv run --directory C:\SANTIAGO\quiron quiron cards --vault <this vault> --audit --json
+quiron cards --vault <this vault> --audit --json
 ```
 
 If `candidates` is empty, say so and stop. Note `informational` separately:
@@ -47,12 +47,12 @@ For each card the reviewer looked at, build one `ReviewProposal`:
 
 - `quality`: `"ok"` if the reviewer said fine, `"flagged"` if it recommended a fix that could not be fully resolved this pass, `"retired"` if the card was deleted or merged into another.
 - `reviewer_verdict`: the reviewer's own words, e.g. `"split into 2"`, `"fine"`, or `"revised wording"`.
-- `lapses_at_review`: copy this from the `--audit` output's `lapses` field for that card. Do not re-fetch Anki.
+- `lapses_at_review`: copy this from the `--audit` output's `lapses` field for that card. Do not recompute it.
 
 Write the full list to a temp JSON file, then run:
 
 ```bash
-uv run --directory C:\SANTIAGO\quiron quiron cards --vault <this vault> --record-review <file>
+quiron cards --vault <this vault> --record-review <file>
 ```
 
 A `card_path` that does not match any `CardRef` is reported as skipped, not

@@ -1,0 +1,59 @@
+{
+  "files": {
+    ".claude/commands/drill.md": {
+      "base": "6a778c7c8706e5706d419ecff95c2eb09e1c2e9b1a59b96f655be13bd4e7c5a3"
+    },
+    ".claude/commands/explain.md": {
+      "base": "55193b6e9fa67ff21cb757fd950808622475578f387be295ed05c29cec025d81"
+    },
+    ".claude/commands/talk.md": {
+      "base": "4b7f322f0b899e4cf211d67a3d7606f7444b11211f2460ed4d3c66c14893c4f0"
+    },
+    ".claude/skills/quiron-cards-audit/SKILL.md": {
+      "base": "c24817d5f1f65be04b412475485c7bcbfac31991e53a449de0bf632f6f1aa584"
+    },
+    ".claude/skills/quiron-cards-decide/SKILL.md": {
+      "base": "7bb183ff0782f727e7807184e0549a967ff1f3e084322faaa26afae64d63db2b"
+    },
+    ".claude/skills/quiron-council/SKILL.md": {
+      "base": "0072d9404726da27e3d705a38cde7616b8dc73fe43259964b956369b6cebb9df"
+    },
+    ".claude/skills/quiron-inbox/SKILL.md": {
+      "base": "b59d713bad7e300da3cd50208ed7b04bf0faea76e19e9e751aab8eb7bdd2e213"
+    },
+    ".claude/skills/quiron-init/SKILL.md": {
+      "base": "4874d479358b863ed9ed715448c9658d2ee4a6f64240cd20f56ee3870867a7d9"
+    },
+    ".claude/skills/quiron-lint/SKILL.md": {
+      "base": "17e40014b36082c380de0e72f134f03ea77ddb248760a60d29b82ca6aef2606a"
+    },
+    ".opencode/commands/drill.md": {
+      "base": "6a778c7c8706e5706d419ecff95c2eb09e1c2e9b1a59b96f655be13bd4e7c5a3"
+    },
+    ".opencode/commands/explain.md": {
+      "base": "55193b6e9fa67ff21cb757fd950808622475578f387be295ed05c29cec025d81"
+    },
+    ".opencode/commands/talk.md": {
+      "base": "4b7f322f0b899e4cf211d67a3d7606f7444b11211f2460ed4d3c66c14893c4f0"
+    },
+    ".opencode/skills/quiron-cards-audit/SKILL.md": {
+      "base": "34a9c99dba4383733651b4714c46ce6d53435a73d3c29b4e624fbcbe75680ccc"
+    },
+    ".opencode/skills/quiron-cards-decide/SKILL.md": {
+      "base": "ec6fb020a817559e811701e72ba658890ef0b351f2e797f6591e3a29ac5d85bf"
+    },
+    ".opencode/skills/quiron-council/SKILL.md": {
+      "base": "0072d9404726da27e3d705a38cde7616b8dc73fe43259964b956369b6cebb9df"
+    },
+    ".opencode/skills/quiron-inbox/SKILL.md": {
+      "base": "9199f0035766fff3f1fbc92a7d1ca377b266cd646303344b709533ca20127b14"
+    },
+    ".opencode/skills/quiron-init/SKILL.md": {
+      "base": "b91436f693d76e5ea6f9d0cd8e7e474711509c08e29b9fb0755476f79ba9835f"
+    },
+    ".opencode/skills/quiron-lint/SKILL.md": {
+      "base": "17e40014b36082c380de0e72f134f03ea77ddb248760a60d29b82ca6aef2606a"
+    }
+  },
+  "quiron_version": "0.3.0"
+}

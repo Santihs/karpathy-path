@@ -6,9 +6,9 @@ description: Scaffold or re-sync quiron's Claude Code and OpenCode plumbing into
 # quiron-init
 
 `quiron migrate` (`src/quiron/migrate.py`) wraps `copier` against
-`C:\SANTIAGO\quiron\templates\`. It does not invent vault pedagogy
+quiron's packaged templates (`quiron/templates/`). It does not invent vault pedagogy
 (`CLAUDE.md` session protocols, `01-Phases/` vs `01-Sections/` structure,
-git init, Anki deck/namespace setup). Those stay vault-owned.
+git init). Those stay vault-owned.
 
 What it scaffolds: shared `.claude/` and `.opencode/` skill/agent/command
 files, the OpenCode `AGENTS.md` bridge, the capture-callout block in
@@ -25,7 +25,7 @@ answers `quiron migrate` needs. This is the judgment call, not the templating:
 - `--subject-expertise`: one or two sentences on the domain and expected reviewer expertise. Turn what the user said in conversation into this framing yourself; do not just ask them to write it verbatim.
 - `--deck-path`: glob for the live quiz-bank deck, e.g. `04-Quiz-Bank/*.md`. The default is fine for a brand-new vault with no per-topic subfolder yet.
 - `--topic-notes-path`: glob for topic notes, e.g. `02-Topics/*.md`.
-- `--resync-command`: leave the default unless this vault already has a live Anki-synced deck and a known sync command.
+- `--resync-command`: leave the default unless this vault has an external deck sync step (none needed with native recall).
 - `--domain-framing`: a short clause `quiz-reviewer.md` inserts when checking topic notes, e.g. `or a math derivation skipping a step` for a math vault, or `or a claim that would fail in a real project` for a tooling course.
 
 ## Step 2 - Dry-Run First For Existing Vaults
@@ -60,7 +60,7 @@ supports a full migration with `--deck devtalles`. Karpathy's one-card-per-file
 deck supports a full migration too.
 
 ```bash
-uv run --directory C:\SANTIAGO\quiron quiron migrate --vault <vault> --subject-expertise "<...>" --deck-path "<...>" --topic-notes-path "<...>" --resync-command "<...>" --domain-framing "<...>" [--templates-only]
+quiron migrate --vault <vault> --subject-expertise "<...>" --deck-path "<...>" --topic-notes-path "<...>" --resync-command "<...>" --domain-framing "<...>" [--templates-only]
 ```
 
 ## Step 3 - Apply
@@ -74,6 +74,6 @@ vault supports the full seed path.
 Summarize the files created/updated/skipped. For a full migration, also report
 the seed and doctor results; for `--templates-only`, state explicitly that
 neither ran. Remind the user that `CLAUDE.md` pedagogy, `01-*/` structure, git
-init, and Anki setup are still manual next steps; `AGENTS.md` is only the
+init are still manual next steps; `AGENTS.md` is only the
 OpenCode bridge to that vault-owned pedagogy.
 
