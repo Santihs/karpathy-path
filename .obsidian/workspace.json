@@ -13,15 +13,72 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "05-Projects/hubia-ml-2026/clases/04-2026-12-01.md",
+                "file": "02-Topics/ML-Classification-Metrics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04-2026-12-01"
+              "title": "ML-Classification-Metrics"
+            }
+          },
+          {
+            "id": "9392250131d73599",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "05-Projects/hubia-ml-2026/tareas/tarea-2/tarea-2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "tarea-2"
+            }
+          },
+          {
+            "id": "207c53244b9a54a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02-Topics/Logistic-Regression.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Logistic-Regression"
+            }
+          },
+          {
+            "id": "19e8b5d137e57c50",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06-Doubts-Resolved/train-test-split.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "train-test-split"
+            }
+          },
+          {
+            "id": "d35d25294bfdb65b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06-Doubts-Resolved/metricas-clasificacion-y-matriz-de-confusion.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "metricas-clasificacion-y-matriz-de-confusion"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -55,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tarea2",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,7 +133,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -186,8 +244,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "c54a21a61dec239c",
+  "active": "9392250131d73599",
   "lastOpenFiles": [
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/informe.fls",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/informe.out",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/informe.log",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/informe.fdb_latexmk",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/informe.aux",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/informe.tex.tmp.14880.aa10a5da5959",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/informe.tex.tmp.14880.9718c71f8707",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/informe.tex.tmp.14880.27caffc50859",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/sedtBLHiB",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/informe.pdf",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/sedKxD05o",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/experiments/logreg_overview.png",
+    "06-Doubts-Resolved/arboles-vs-logreg-cuando-gana-cada-uno.md",
+    "06-Doubts-Resolved/gradient-boosting-como-funciona.md",
+    "06-Doubts-Resolved/gini-vs-entropia-arbol.md",
+    "06-Doubts-Resolved/escalado-antes-o-despues-split.md",
+    "02-Topics/Logistic-Regression.md",
+    "05-Projects/hubia-ml-2026/tareas/tarea-2/tarea-2.md",
+    "02-Topics/Decision-Trees-Ensembles.md",
+    "02-Topics/ML-Classification-Metrics.md",
+    "06-Doubts-Resolved/train-test-split.md",
+    "06-Doubts-Resolved/metricas-clasificacion-y-matriz-de-confusion.md",
+    "05-Projects/hubia-ml-2026/clases/04-2026-12-01.md",
     "03-Daily-Logs/2026-12-01.md",
     "Pasted image 20261201205711.png",
     "Pasted image 20261201204743.png",
@@ -200,23 +281,9 @@
     "06-Doubts-Resolved/elbow-yellowbrick-distortion-score.md",
     "Pasted image 20261201195715.png",
     "Pasted image 20261201193725.png",
-    "05-Projects/hubia-ml-2026/clases/04-2026-12-01.md.tmp.16852.f4196d9c8d49",
-    "Pasted image 20261201193450.png",
-    "05-Projects/hubia-ml-2026/material/unidad-3/unidad-3.pdf",
-    "05-Projects/hubia-ml-2026/material/unidad-3",
-    "05-Projects/hubia-ml-2026/material/unidad-3.pdf",
     "05-Projects/hubia-ml-2026/clases/03-2026-11-30.md",
-    "05-Projects/hubia-ml-2026/sed5QhQBB",
-    "05-Projects/hubia-ml-2026/clases/04-2026-12-01.md",
     "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md",
-    "05-Projects/hubia-ml-2026/clases/03-2026-11-30.md.tmp.27632.883540a8e59f",
-    "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.6041116fdf43",
-    "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.c2ea88eafc3b",
-    "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.2b2a8a7910ec",
-    "05-Projects/hubia-ml-2026/clases/02-2026-11-24.md.tmp.14056.e1489961728f",
-    "02-Topics/Logistic-Regression.md",
     "06-Doubts-Resolved/knn-para-que-sirve-y-visualizacion.md",
-    "06-Doubts-Resolved/train-test-split.md",
     "05-Projects/hubia-ml-2026/clases/01-2026-11-17.md",
     "05-Projects/hubia-ml-2026/clases/_template.md",
     "06-Doubts-Resolved/triangular-solve-zero-pivot.md",
@@ -224,15 +291,6 @@
     "04-Quiz-Bank/karpathy/2026-07-22-vw-p-geometricamente-p-es-perpendicular-a.md",
     "04-Quiz-Bank/karpathy/2026-07-22-derivacion-de-vw-por-dualidad-ch11-cuales.md",
     "04-Quiz-Bank/karpathy/cual-es-la-diferencia-entre-determinante-real-ch6.md",
-    "04-Quiz-Bank/karpathy/por-que-el-determinante-con-i-j-k.md",
-    "04-Quiz-Bank/karpathy/explica-paso-a-paso-como-dualidad-deriva-la.md",
-    "04-Quiz-Bank/karpathy/una-red-neuronal-tiene-embeddings-de-512-dimensiones.md",
-    "04-Quiz-Bank/karpathy/conexion-entre-producto-cruz-y-dualidad-como-se.md",
-    "04-Quiz-Bank/karpathy/que-representa-geometricamente-v-w.md",
-    "04-Quiz-Bank/karpathy/para-que-dimensiones-esta-definido-el-producto-cruz.md",
-    "04-Quiz-Bank/karpathy/si-u-08-06-y-lo-uso-como.md",
-    "04-Quiz-Bank/karpathy/explica-dualidad-en-una-oracion.md",
-    "04-Quiz-Bank/karpathy/por-que-en-attention-de-transformers-se-usan.md",
-    "04-Quiz-Bank/karpathy/dado-v-2-0-y-w-1-1.md"
+    "04-Quiz-Bank/karpathy/por-que-el-determinante-con-i-j-k.md"
   ]
 }
